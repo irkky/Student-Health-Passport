@@ -1,0 +1,2438 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Student Health Passport - A school-wide student health record workspace.">
+
+    <meta name="theme-color" content="#087e8b">
+
+    <title>Student Health Passport | HealthMate</title>
+
+    <!-- Website icon -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Custom JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ===================================== -->
+    <!-- APPLICATION LAYOUT                    -->
+    <!-- ===================================== -->
+
+    <div class="app-container">
+
+        <!-- ================================= -->
+        <!-- SIDEBAR NAVIGATION                -->
+        <!-- ================================= -->
+
+        <aside class="sidebar" id="sidebar">
+
+            <div class="sidebar-header">
+
+                <div class="brand-logo">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+
+                <div class="brand-text">
+                    <h1>HealthMate</h1>
+                    <p>Student Health Passport</p>
+                </div>
+
+            </div>
+
+            <div class="sidebar-divider"></div>
+
+            <nav class="sidebar-nav" aria-label="Main navigation">
+
+                <p class="nav-label">MAIN MENU</p>
+
+                <button
+                    type="button"
+                    class="nav-item active"
+                    data-page="dashboard"
+                    aria-current="page">
+
+                    <i class="fa-solid fa-house"></i>
+                    <span>Dashboard</span>
+
+                </button>
+
+                <button
+                    type="button"
+                    class="nav-item"
+                    data-page="students">
+
+                    <i class="fa-solid fa-users"></i>
+                    <span>All Students</span>
+
+                </button>
+
+                <button
+                    type="button"
+                    class="nav-item"
+                    data-page="passport">
+
+                    <i class="fa-solid fa-id-card"></i>
+                    <span>Health Passport</span>
+
+                </button>
+
+                <button
+                    type="button"
+                    class="nav-item"
+                    data-page="update">
+
+                    <i class="fa-solid fa-pen-to-square"></i>
+                    <span>Update Records</span>
+
+                </button>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <div class="sidebar-info">
+                    <i class="fa-solid fa-shield-heart"></i>
+
+                    <div>
+                        <strong>Health & Safety</strong>
+                        <p>Every student matters!</p>
+                    </div>
+                </div>
+
+                <div class="sidebar-footer">
+                    <p>Every grade. Every student.</p>
+                    <span>Student Care Workspace</span>
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- ================================= -->
+        <!-- MAIN CONTENT AREA                 -->
+        <!-- ================================= -->
+
+        <div class="main-wrapper">
+
+            <!-- ============================= -->
+            <!-- TOP HEADER                    -->
+            <!-- ============================= -->
+
+            <header class="top-header">
+
+                <div class="header-left">
+
+                    <button
+                        type="button"
+                        class="menu-toggle"
+                        id="menuToggle"
+                        aria-label="Toggle navigation"
+                        aria-controls="sidebar"
+                        aria-expanded="false">
+
+                        <i class="fa-solid fa-bars"></i>
+
+                    </button>
+
+                    <div class="breadcrumb">
+                        <span>HealthMate</span>
+                        <i class="fa-solid fa-chevron-right"></i>
+                        <strong id="currentPageName">Dashboard</strong>
+                    </div>
+
+                </div>
+
+                <div class="header-right">
+
+                    <div class="header-date" id="currentDate">
+                        <i class="fa-regular fa-calendar"></i>
+                        <span>Today</span>
+                    </div>
+
+                    <div class="user-profile">
+
+                        <div class="user-avatar">
+                            <i class="fa-solid fa-user-nurse"></i>
+                        </div>
+
+                        <div class="user-details">
+                            <strong>School Nurse</strong>
+                            <span>Health Workspace</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- ============================= -->
+            <!-- PAGE CONTENT                  -->
+            <!-- ============================= -->
+
+            <main class="main-content" id="mainContent">
+
+                <!-- information banner -->
+
+                <div class="workspace-banner" role="note">
+
+                    <i class="fa-solid fa-circle-info"></i>
+
+                    <p>
+                        <strong>Care starts with connection.</strong> One place for every student's health passport, across every grade and section.
+                    </p>
+
+                </div>
+
+
+                <!-- ========================= -->
+                <!-- SCREEN 1: DASHBOARD       -->
+                <!-- ========================= -->
+
+                <section
+                    class="page-section active"
+                    id="dashboardPage"
+                    aria-labelledby="dashboardHeading">
+
+                    <!-- Welcome section -->
+
+                    <div class="welcome-section">
+
+                        <div class="welcome-content">
+
+                            <span class="welcome-tag">
+                                <i class="fa-solid fa-heart"></i>
+                                School Health Made Simple
+                            </span>
+
+                            <h2 id="dashboardHeading">
+                                A healthier school<br>starts with care.
+                            </h2>
+
+                            <p>
+                                Keep student health information organized,
+                                find records quickly, and help make
+                                your school a safer place.
+                            </p>
+
+                            <button
+                                type="button"
+                                class="btn btn-primary"
+                                id="exploreStudentsBtn">
+
+                                <i class="fa-solid fa-users"></i>
+                                Open Student Directory
+
+                            </button>
+
+                        </div>
+
+                        <div class="welcome-illustration">
+
+                            <div class="illustration-circle">
+
+                                <i class="fa-solid fa-user-doctor"></i>
+
+                                <span class="floating-icon icon-one">
+                                    <i class="fa-solid fa-heart-pulse"></i>
+                                </span>
+
+                                <span class="floating-icon icon-two">
+                                    <i class="fa-solid fa-notes-medical"></i>
+                                </span>
+
+                                <span class="floating-icon icon-three">
+                                    <i class="fa-solid fa-shield-heart"></i>
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Statistics -->
+
+                    <div class="section-heading">
+
+                        <div>
+                            <h3>Health Overview</h3>
+                            <p>A quick look at our student health records.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="stats-grid">
+
+                        <div class="stat-card stat-blue">
+
+                            <div class="stat-icon">
+                                <i class="fa-solid fa-users"></i>
+                            </div>
+
+                            <div class="stat-info">
+                                <p>Total Students</p>
+                                <h3 id="totalStudents">0</h3>
+                                <span>Registered students</span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="stat-card stat-green">
+
+                            <div class="stat-icon">
+                                <i class="fa-solid fa-id-card"></i>
+                            </div>
+
+                            <div class="stat-info">
+                                <p>Health Passports</p>
+                                <h3 id="totalPassports">0</h3>
+                                <span>Digital records available</span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="stat-card stat-orange">
+
+                            <div class="stat-icon">
+                                <i class="fa-solid fa-triangle-exclamation"></i>
+                            </div>
+
+                            <div class="stat-info">
+                                <p>Students With Allergies</p>
+                                <h3 id="allergyCount">0</h3>
+                                <span>Require allergy awareness</span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="stat-card stat-purple">
+
+                            <div class="stat-icon">
+                                <i class="fa-solid fa-calendar-check"></i>
+                            </div>
+
+                            <div class="stat-info">
+                                <p>Records Due for Review</p>
+                                <h3 id="reviewDueCount">0</h3>
+                                <span>Annual health record checks</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Quick actions -->
+
+                    <div class="section-heading">
+
+                        <div>
+                            <h3>Quick Actions</h3>
+                            <p>What would you like to do today?</p>
+                        </div>
+
+                    </div>
+
+                    <div class="quick-actions-grid">
+
+                        <button
+                            type="button"
+                            class="quick-action-card"
+                            id="quickSearchBtn">
+
+                            <div class="quick-action-icon blue">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </div>
+
+                            <h4>Find a Student</h4>
+
+                            <p>
+                                Search student records by
+                                name or student ID.
+                            </p>
+
+                            <span>
+                                Search Now
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+
+                        </button>
+
+
+                        <button
+                            type="button"
+                            class="quick-action-card"
+                            id="quickPassportBtn">
+
+                            <div class="quick-action-icon green">
+                                <i class="fa-solid fa-id-card"></i>
+                            </div>
+
+                            <h4>View Health Passport</h4>
+
+                            <p>
+                                View important health details
+                                on a single digital card.
+                            </p>
+
+                            <span>
+                                View Passport
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+
+                        </button>
+
+
+                        <button
+                            type="button"
+                            class="quick-action-card"
+                            id="quickUpdateBtn">
+
+                            <div class="quick-action-icon orange">
+                                <i class="fa-solid fa-pen-to-square"></i>
+                            </div>
+
+                            <h4>Update Health Details</h4>
+
+                            <p>
+                                Review and update student health records.
+                            </p>
+
+                            <span>
+                                Update Records
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- Health Analytics & Insights -->
+
+                    <div class="section-heading section-heading-space">
+
+                        <div>
+                            <h3>Health Analytics & Insights</h3>
+                            <p>School-wide medical distributions, body composition, and review compliance.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="analytics-grid">
+
+                        <div class="analytics-card">
+                            <div class="analytics-card-header">
+                                <h4><i class="fa-solid fa-droplet text-red"></i> Blood Group Distribution</h4>
+                                <span class="analytics-badge" id="analyticsTotalRecords">0 Records</span>
+                            </div>
+                            <div class="analytics-card-body" id="bloodGroupAnalytics">
+                                <!-- Generated by JavaScript -->
+                            </div>
+                        </div>
+
+                        <div class="analytics-card">
+                            <div class="analytics-card-header">
+                                <h4><i class="fa-solid fa-weight-scale text-amber"></i> BMI & Body Composition</h4>
+                                <span class="analytics-badge">Pediatric Standards</span>
+                            </div>
+                            <div class="analytics-card-body" id="bmiAnalytics">
+                                <!-- Generated by JavaScript -->
+                            </div>
+                        </div>
+
+                        <div class="analytics-card">
+                            <div class="analytics-card-header">
+                                <h4><i class="fa-solid fa-shield-heart text-green"></i> Health Status & Compliance</h4>
+                                <span class="analytics-badge" id="analyticsReviewCompliance">--</span>
+                            </div>
+                            <div class="analytics-card-body" id="healthStatusAnalytics">
+                                <!-- Generated by JavaScript -->
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Recent students -->
+
+                    <div class="section-heading section-heading-space">
+
+                        <div>
+                            <h3>Student Records</h3>
+                            <p>Quick access to student health passports.</p>
+                        </div>
+
+                        <button
+                            type="button"
+                            class="btn btn-outline"
+                            id="viewAllStudentsBtn">
+
+                            View All
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="recent-students-grid" id="recentStudentsGrid">
+
+                        <!-- Student cards added by JavaScript -->
+
+                    </div>
+
+                </section>
+
+
+                <!-- ========================= -->
+                <!-- SCREEN 2: STUDENT LIST    -->
+                <!-- ========================= -->
+
+                <section
+                    class="page-section"
+                    id="studentsPage"
+                    aria-labelledby="studentsHeading"
+                    hidden>
+
+                    <div class="page-heading">
+
+                        <div>
+                            <span class="page-eyebrow">
+                                STUDENT DIRECTORY
+                            </span>
+
+                            <h2 id="studentsHeading">All Students</h2>
+
+                            <p>
+                                Find students, view health passports,
+                                and manage student records.
+                            </p>
+                        </div>
+
+                        <div class="page-heading-actions">
+
+                            <button
+                                type="button"
+                                class="btn btn-outline btn-import"
+                                id="importExcelBtn">
+
+                                <i class="fa-solid fa-file-arrow-up"></i>
+                                Import CSV
+
+                            </button>
+
+                            <input type="file" id="importFileInput" accept=".csv, .tsv, .txt" hidden>
+
+                            <button
+                                type="button"
+                                class="btn btn-outline btn-export"
+                                id="exportExcelBtn">
+
+                                <i class="fa-solid fa-file-excel"></i>
+                                Export to Excel
+
+                            </button>
+
+                            <button
+                                type="button"
+                                class="btn btn-primary"
+                                id="addNewStudentBtn">
+
+                                <i class="fa-solid fa-user-plus"></i>
+                                Add New Student
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Search and filters -->
+
+                    <div class="search-panel">
+
+                        <div class="search-input-wrapper">
+
+                            <i class="fa-solid fa-magnifying-glass"></i>
+
+                            <input
+                                type="search"
+                                id="studentSearch"
+                                placeholder="Search by student name or ID..."
+                                aria-label="Search students"
+                                autocomplete="off">
+
+                        </div>
+
+                        <div class="filter-wrapper"><i class="fa-solid fa-graduation-cap"></i><select id="gradeFilter" aria-label="Filter by grade"><option value="all">All Grades</option></select></div>
+                        <div class="filter-wrapper"><i class="fa-solid fa-layer-group"></i><select id="sectionFilter" aria-label="Filter by section"><option value="all">All Sections</option></select></div>
+                        <div class="filter-wrapper">
+
+                            <i class="fa-solid fa-filter"></i>
+
+                            <select
+                                id="classFilter"
+                                aria-label="Filter students by class">
+
+                                <option value="all">All Classes</option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="filter-wrapper sort-wrapper">
+
+                            <i class="fa-solid fa-arrow-down-short-wide"></i>
+
+                            <select
+                                id="sortStudentsSelect"
+                                aria-label="Sort students">
+
+                                <option value="name-asc">Sort: Name (A-Z)</option>
+                                <option value="name-desc">Sort: Name (Z-A)</option>
+                                <option value="id-asc">Sort: Student ID</option>
+                                <option value="class-asc">Sort: Class / Grade</option>
+                                <option value="review-due">Sort: Review Due First</option>
+                                <option value="bmi-desc">Sort: BMI (High to Low)</option>
+                                <option value="bmi-asc">Sort: BMI (Low to High)</option>
+
+                            </select>
+
+                        </div>
+
+                        <!-- Quick Health Filter Chips -->
+
+                        <div class="health-filter-chips" id="healthFilterChips">
+
+                            <span class="chips-label">
+                                <i class="fa-solid fa-bolt"></i> Quick Filters:
+                            </span>
+
+                            <button type="button" class="chip-filter active" data-filter="all" id="chipFilterAll">
+                                All (<span id="chipCountAll">0</span>)
+                            </button>
+
+                            <button type="button" class="chip-filter" data-filter="allergies" id="chipFilterAllergies">
+                                <i class="fa-solid fa-triangle-exclamation"></i> Allergies (<span id="chipCountAllergies">0</span>)
+                            </button>
+
+                            <button type="button" class="chip-filter" data-filter="conditions" id="chipFilterConditions">
+                                <i class="fa-solid fa-heart-pulse"></i> Conditions (<span id="chipCountConditions">0</span>)
+                            </button>
+
+                            <button type="button" class="chip-filter" data-filter="overdue" id="chipFilterOverdue">
+                                <i class="fa-solid fa-clock-rotate-left"></i> Review Due (<span id="chipCountOverdue">0</span>)
+                            </button>
+
+                            <button type="button" class="chip-filter" data-filter="bmi-attention" id="chipFilterBmi">
+                                <i class="fa-solid fa-weight-scale"></i> Weight Attention (<span id="chipCountBmi">0</span>)
+                            </button>
+
+                            <button type="button" class="chip-filter" data-filter="vision" id="chipFilterVision">
+                                <i class="fa-solid fa-eye"></i> Vision (<span id="chipCountVision">0</span>)
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="directory-note"><span class="scope-label">SCHOOL-WIDE DIRECTORY</span><p>From nursery to senior school. Choose a suggested grade or enter your own grade and section when adding or editing a student.</p></div>
+<!-- Student list -->
+
+                    <div class="student-list-header">
+
+                        <div class="student-list-title-group">
+                            <h3>Student Directory</h3>
+                            <span id="studentResultCount">0 students found</span>
+                        </div>
+
+                        <div class="view-toggle-group">
+
+                            <button
+                                type="button"
+                                class="view-toggle-btn active"
+                                id="cardViewBtn"
+                                title="Grid Card View"
+                                aria-label="Card View">
+
+                                <i class="fa-solid fa-grip"></i>
+                                <span>Cards</span>
+
+                            </button>
+
+                            <button
+                                type="button"
+                                class="view-toggle-btn"
+                                id="tableViewBtn"
+                                title="Spreadsheet Table View"
+                                aria-label="Table View">
+
+                                <i class="fa-solid fa-table-list"></i>
+                                <span>Table</span>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div class="students-grid" id="studentsGrid">
+
+                        <!-- Students loaded by JavaScript -->
+
+                    </div>
+
+                    <!-- Spreadsheet Table View -->
+
+                    <div class="students-table-container" id="studentsTableContainer" hidden>
+
+                        <div class="table-responsive">
+
+                            <table class="students-table" id="studentsTable">
+
+                                <thead>
+                                    <tr>
+                                        <th class="col-checkbox">
+                                            <input type="checkbox" id="selectAllCheckbox" aria-label="Select all students">
+                                        </th>
+                                        <th>Student</th>
+                                        <th>Class</th>
+                                        <th>Blood</th>
+                                        <th>Height & Weight</th>
+                                        <th>BMI & Status</th>
+                                        <th>Allergies & Conditions</th>
+                                        <th>Emergency Contact</th>
+                                        <th class="col-actions">Actions</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody id="studentsTableBody">
+                                    <!-- Populated by JavaScript -->
+                                </tbody>
+
+                            </table>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Batch Actions Floating Bar -->
+
+                    <div class="batch-action-bar" id="batchActionBar" hidden>
+
+                        <div class="batch-bar-content">
+
+                            <div class="batch-count">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <strong id="batchSelectedCount">0</strong>
+                                <span>selected</span>
+                            </div>
+
+                            <div class="batch-actions">
+
+                                <button
+                                    type="button"
+                                    class="btn btn-outline btn-sm"
+                                    id="batchSelectAllBtn">
+                                    Select All Filtered (<span id="batchTotalFilteredCount">0</span>)
+                                </button>
+
+                                <button
+                                    type="button"
+                                    class="btn btn-outline btn-sm"
+                                    id="batchDeselectBtn">
+                                    Clear Selection
+                                </button>
+
+                                <button
+                                    type="button"
+                                    class="btn btn-outline btn-sm"
+                                    id="batchExportBtn">
+                                    <i class="fa-solid fa-file-excel"></i>
+                                    Export Selected
+                                </button>
+
+                                <button
+                                    type="button"
+                                    class="btn btn-primary btn-sm"
+                                    id="batchPrintBtn">
+                                    <i class="fa-solid fa-print"></i>
+                                    Print Selected Cards
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Empty search result -->
+
+                    <div
+                        class="empty-state"
+                        id="emptySearchState"
+                        hidden>
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        <h3>No Students Found</h3>
+
+                        <p>
+                            Try searching with another
+                            student name or ID.
+                        </p>
+
+                        <button
+                            type="button"
+                            class="btn btn-primary"
+                            id="clearSearchBtn">
+
+                            Clear Search
+
+                        </button>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ========================= -->
+                <!-- SCREEN 3: HEALTH PASSPORT -->
+                <!-- ========================= -->
+
+                <section
+                    class="page-section"
+                    id="passportPage"
+                    aria-labelledby="passportHeading"
+                    hidden>
+
+                    <div class="page-heading">
+
+                        <div>
+                            <span class="page-eyebrow">
+                                DIGITAL HEALTH RECORD
+                            </span>
+
+                            <h2 id="passportHeading">
+                                Student Health Passport
+                            </h2>
+
+                            <p>
+                                Important health information,
+                                all in one place.
+                            </p>
+                        </div>
+
+                        <button
+                            type="button"
+                            class="btn btn-outline"
+                            id="backToStudentsBtn">
+
+                            <i class="fa-solid fa-arrow-left"></i>
+                            Back to Students
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- Student selection -->
+
+                    <div class="passport-selector">
+
+                        <label for="passportStudentSelect">
+                            Select Student
+                        </label>
+
+                        <select id="passportStudentSelect">
+                            <option value="">
+                                Choose a student
+                            </option>
+                        </select>
+
+                    </div>
+
+
+                    <!-- Main health passport card -->
+
+                    <article class="health-passport-card" id="healthPassportCard">
+
+                        <div class="passport-top-bar">
+
+                            <div class="passport-brand">
+
+                                <i class="fa-solid fa-heart-pulse"></i>
+
+                                <div>
+                                    <h3>HealthMate</h3>
+                                    <p>Digital Student Health Passport</p>
+                                </div>
+
+                            </div>
+
+                            <span class="passport-badge">
+                                <i class="fa-solid fa-shield-heart"></i>
+                                Student Health Card
+                            </span>
+
+                        </div>
+
+
+                        <!-- Student identity -->
+
+                        <div class="passport-student-header">
+
+                            <div class="student-avatar-large">
+
+                                <i class="fa-solid fa-user-graduate"></i>
+
+                            </div>
+
+                            <div class="passport-student-info">
+
+                                <span>STUDENT HEALTH RECORD</span>
+
+                                <h3 id="passportStudentName">
+                                    Select a Student
+                                </h3>
+
+                                <div class="student-meta">
+
+                                    <span>
+                                        <i class="fa-solid fa-fingerprint"></i>
+                                        ID:
+                                        <strong id="passportStudentId">--</strong>
+                                    </span>
+
+                                    <span>
+                                        <i class="fa-solid fa-school"></i>
+                                        Class:
+                                        <strong id="passportStudentClass">--</strong>
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                            <div class="passport-emergency-qr" id="passportQrWidget">
+
+                                <div class="qr-code-box" id="passportQrBox" title="Click to enlarge Emergency QR" tabindex="0" role="button" aria-label="Open emergency medical QR">
+                                    <!-- Dynamic QR SVG will render here -->
+                                </div>
+
+                                <div class="qr-caption">
+                                    <i class="fa-solid fa-qrcode"></i>
+                                    <span>Emergency ID</span>
+                                    <small>Tap to enlarge</small>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Five health details -->
+
+                        <div class="passport-body">
+
+                            <div class="passport-section-title">
+
+                                <i class="fa-solid fa-notes-medical"></i>
+                                <h4>Important Health Information</h4>
+
+                            </div>
+
+                            <div class="health-details-grid">
+
+                                <!-- Detail 1 -->
+
+                                <div class="health-detail-item">
+
+                                    <div class="detail-icon blood-icon">
+                                        <i class="fa-solid fa-droplet"></i>
+                                    </div>
+
+                                    <div class="detail-content">
+                                        <span>Blood Group</span>
+                                        <strong id="passportBloodGroup">--</strong>
+                                    </div>
+
+                                </div>
+
+
+                                <!-- Detail 2 -->
+
+                                <div class="health-detail-item">
+
+                                    <div class="detail-icon allergy-icon">
+                                        <i class="fa-solid fa-triangle-exclamation"></i>
+                                    </div>
+
+                                    <div class="detail-content">
+                                        <span>Allergies</span>
+                                        <strong id="passportAllergies">--</strong>
+                                    </div>
+
+                                </div>
+
+
+                                <!-- Detail 3 -->
+
+                                <div class="health-detail-item">
+
+                                    <div class="detail-icon condition-icon">
+                                        <i class="fa-solid fa-heart-pulse"></i>
+                                    </div>
+
+                                    <div class="detail-content">
+                                        <span>Medical Conditions</span>
+                                        <strong id="passportConditions">--</strong>
+                                    </div>
+
+                                </div>
+
+
+                                <!-- Detail 4 -->
+
+                                <div class="health-detail-item">
+
+                                    <div class="detail-icon medication-icon">
+                                        <i class="fa-solid fa-capsules"></i>
+                                    </div>
+
+                                    <div class="detail-content">
+                                        <span>Current Medications</span>
+                                        <strong id="passportMedications">--</strong>
+                                    </div>
+
+                                </div>
+
+
+                                <!-- Detail 5 -->
+
+                                <div class="health-detail-item">
+
+                                    <div class="detail-icon height-icon">
+                                        <i class="fa-solid fa-ruler-vertical"></i>
+                                    </div>
+
+                                    <div class="detail-content">
+                                        <span>Height</span>
+                                        <strong id="passportHeight">--</strong>
+                                    </div>
+
+                                </div>
+
+
+                                <!-- Detail 6 -->
+
+                                <div class="health-detail-item">
+
+                                    <div class="detail-icon weight-icon">
+                                        <i class="fa-solid fa-weight-scale"></i>
+                                    </div>
+
+                                    <div class="detail-content">
+                                        <span>Weight</span>
+                                        <strong id="passportWeight">--</strong>
+                                    </div>
+
+                                </div>
+
+
+                                <!-- Detail 7 -->
+
+                                <div class="health-detail-item">
+
+                                    <div class="detail-icon dob-icon">
+                                        <i class="fa-solid fa-cake-candles"></i>
+                                    </div>
+
+                                    <div class="detail-content">
+                                        <span>Date of Birth</span>
+                                        <strong id="passportDOB">--</strong>
+                                    </div>
+
+                                </div>
+
+
+                                <!-- Detail 8 -->
+
+                                <div class="health-detail-item">
+
+                                    <div class="detail-icon vision-icon">
+                                        <i class="fa-solid fa-eye"></i>
+                                    </div>
+
+                                    <div class="detail-content">
+                                        <span>Vision</span>
+                                        <strong id="passportVision">--</strong>
+                                    </div>
+
+                                </div>
+
+
+                                <!-- Detail 9 -->
+
+                                <div class="health-detail-item">
+
+                                    <div class="detail-icon dental-icon">
+                                        <i class="fa-solid fa-tooth"></i>
+                                    </div>
+
+                                    <div class="detail-content">
+                                        <span>Dental Health</span>
+                                        <strong id="passportDental">--</strong>
+                                    </div>
+
+                                </div>
+
+
+                                <!-- Detail 10 -->
+
+                                <div class="health-detail-item">
+
+                                    <div class="detail-icon bmi-icon">
+                                        <i class="fa-solid fa-calculator"></i>
+                                    </div>
+
+                                    <div class="detail-content">
+                                        <span>BMI & Category</span>
+                                        <strong id="passportBMI">--</strong>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- Detail 5: emergency contact -->
+
+                            <div class="emergency-contact-box">
+
+                                <div class="emergency-contact-icon">
+                                    <i class="fa-solid fa-phone-volume"></i>
+                                </div>
+
+                                <div class="emergency-contact-info">
+
+                                    <span>
+                                        Emergency Contact
+                                    </span>
+
+                                    <h4 id="passportGuardianName">
+                                        --
+                                    </h4>
+
+                                    <p id="passportEmergencyContact">
+                                        --
+                                    </p>
+
+                                </div>
+
+                                <span class="emergency-label">
+                                    IMPORTANT
+                                </span>
+
+                            </div>
+
+                            <!-- Emergency Action / Allergy Alert Banner -->
+
+                            <div class="emergency-crisis-banner" id="passportCrisisBanner" hidden>
+
+                                <div class="crisis-icon">
+                                    <i class="fa-solid fa-triangle-exclamation"></i>
+                                </div>
+
+                                <div class="crisis-content">
+                                    <strong id="passportCrisisTitle">Emergency Health Alert</strong>
+                                    <p id="passportCrisisDescription">Special care instructions for school staff and first responders.</p>
+                                </div>
+
+                                <span class="crisis-badge">ACTION PROTOCOL</span>
+
+                            </div>
+
+                            <!-- Growth & Vitals History Section -->
+
+                            <div class="passport-vitals-section" id="passportVitalsSection">
+
+                                <div class="vitals-section-header">
+
+                                    <div class="vitals-title">
+                                        <i class="fa-solid fa-chart-line"></i>
+                                        <h4>Growth & Vitals History</h4>
+                                    </div>
+
+                                    <span class="vitals-growth-delta" id="vitalsGrowthDelta">
+                                        Baseline Tracker
+                                    </span>
+
+                                </div>
+
+                                <div class="vitals-timeline" id="passportVitalsTimeline">
+                                    <!-- Populated dynamically by JavaScript -->
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Review information -->
+
+                        <div class="passport-review-info">
+
+                            <div>
+
+                                <i class="fa-regular fa-calendar-check"></i>
+
+                                <span>
+                                    Last Reviewed:
+                                    <strong id="passportLastUpdated">--</strong>
+                                </span>
+
+                            </div>
+
+                            <div>
+
+                                <i class="fa-solid fa-clock-rotate-left"></i>
+
+                                <span>
+                                    Next Review:
+                                    <strong id="passportNextReview">--</strong>
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Passport footer -->
+
+                        <div class="passport-footer">
+
+                            <p>
+                                <i class="fa-solid fa-circle-info"></i>
+                                This card is not
+                                a medical diagnosis or treatment guide.
+                            </p>
+
+                            <span>HealthMate | School Health</span>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Passport actions -->
+
+                    <div class="passport-actions">
+<button type="button" class="btn btn-danger" id="deletePassportBtn">Delete Student</button>
+
+                        <button
+                            type="button"
+                            class="btn btn-outline"
+                            id="printPassportBtn">
+
+                            <i class="fa-solid fa-print"></i>
+                            Print Health Card
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="btn btn-primary"
+                            id="editPassportBtn">
+
+                            <i class="fa-solid fa-pen-to-square"></i>
+                            Update Health Details
+
+                        </button>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ========================= -->
+                <!-- SCREEN 4: UPDATE FORM     -->
+                <!-- ========================= -->
+
+                <section
+                    class="page-section"
+                    id="updatePage"
+                    aria-labelledby="updateHeading"
+                    hidden>
+
+                    <div class="page-heading">
+
+                        <div>
+
+                            <span class="page-eyebrow">
+                                ANNUAL HEALTH REVIEW
+                            </span>
+
+                            <h2 id="updateHeading">
+                                Update Health Records
+                            </h2>
+
+                            <p>
+                                Keep student health information
+                                correct and up to date.
+                            </p>
+
+                        </div>
+
+                        <div class="page-heading-icon">
+                            <i class="fa-solid fa-user-nurse"></i>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Nurse information -->
+
+                    <div class="nurse-info-banner">
+
+                        <div class="nurse-info-icon">
+                            <i class="fa-solid fa-shield-heart"></i>
+                        </div>
+
+                        <div>
+
+                            <h4>Nurse Update - Health Workspace</h4>
+
+                            <p>
+                                Keep health details, guardian contacts and annual reviews together. Select a student below to update their passport.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Student update form -->
+
+                    <div class="form-card">
+
+                        <div class="form-card-header">
+
+                            <div>
+                                <h3>Student Health Information</h3>
+
+                                <p>
+                                    Select a student and update their
+                                    health record.
+                                </p>
+                            </div>
+
+                            <i class="fa-solid fa-clipboard-list"></i>
+
+                        </div>
+
+
+                        <form id="healthUpdateForm">
+
+                            <!-- Student selection -->
+
+                            <div class="form-section">
+
+                                <div class="form-section-heading">
+
+                                    <span class="form-step">01</span>
+
+                                    <div>
+                                        <h4>Select Student</h4>
+                                        <p>Choose the health record to update.</p>
+                                    </div>
+
+                                </div>
+
+                                <div class="form-group">
+
+                                    <label for="updateStudentSelect">
+                                        Student
+                                        <span class="required">*</span>
+                                    </label>
+
+                                    <select
+                                        id="updateStudentSelect"
+                                        name="studentId"
+                                        required>
+
+                                        <option value="">
+                                            Select a student
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- Student information -->
+
+                            <div class="form-section">
+
+                                <div class="form-section-heading">
+
+                                    <span class="form-step">02</span>
+
+                                    <div>
+                                        <h4>Student Information</h4>
+                                        <p>Check the student's identity.</p>
+                                    </div>
+
+                                </div>
+
+                                <div class="form-row">
+
+                                    <div class="form-group">
+
+                                        <label for="updateStudentName">
+                                            Full Name
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="updateStudentName"
+                                            readonly
+                                            placeholder="Student name">
+
+                                    </div>
+
+                                    <div class="form-group">
+
+                                        <label for="updateStudentGrade">Grade <span class="required">*</span></label>
+<input id="updateStudentGrade" list="gradeSuggestions" maxlength="40" required>
+</div><div class="form-group">
+<label for="updateStudentSection">Section <span class="required">*</span></label>
+<input id="updateStudentSection" list="sectionSuggestions" maxlength="40" required>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- Health information -->
+
+                            <div class="form-section">
+
+                                <div class="form-section-heading">
+
+                                    <span class="form-step">03</span>
+
+                                    <div>
+                                        <h4>Health Details</h4>
+                                        <p>Review the four medical details.</p>
+                                    </div>
+
+                                </div>
+
+                                <div class="form-row">
+
+                                    <div class="form-group">
+
+                                        <label for="updateBloodGroup">
+                                            Blood Group
+                                        </label>
+
+                                        <select
+                                            id="updateBloodGroup"
+                                            name="bloodGroup"
+                                            required>
+
+                                            <option value="">
+                                                Select Blood Group
+                                            </option>
+
+                                            <option value="A+">A+</option>
+                                            <option value="A-">A-</option>
+                                            <option value="B+">B+</option>
+                                            <option value="B-">B-</option>
+                                            <option value="AB+">AB+</option>
+                                            <option value="AB-">AB-</option>
+                                            <option value="O+">O+</option>
+                                            <option value="O-">O-</option>
+                                            <option value="Unknown">Unknown</option>
+
+                                        </select>
+
+                                    </div>
+
+                                    <div class="form-group">
+
+                                        <label for="updateAllergies">
+                                            Allergies
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="updateAllergies"
+                                            name="allergies"
+                                            maxlength="200"
+                                            placeholder="Example: Peanuts or None">
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="form-row">
+
+                                    <div class="form-group">
+
+                                        <label for="updateConditions">
+                                            Medical Conditions
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="updateConditions"
+                                            name="medicalConditions"
+                                            maxlength="200"
+                                            placeholder="Example: Asthma or None">
+
+                                    </div>
+
+                                    <div class="form-group">
+
+                                        <label for="updateMedications">
+                                            Current Medications
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="updateMedications"
+                                            name="medications"
+                                            maxlength="200"
+                                            placeholder="Example: Inhaler or None">
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="form-row">
+
+                                    <div class="form-group">
+
+                                        <label for="updateHeight">
+                                            Height (cm)
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="updateHeight"
+                                            name="height"
+                                            maxlength="20"
+                                            placeholder="Example: 142 cm">
+
+                                    </div>
+
+                                    <div class="form-group">
+
+                                        <label for="updateWeight">
+                                            Weight (kg)
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="updateWeight"
+                                            name="weight"
+                                            maxlength="20"
+                                            placeholder="Example: 35 kg">
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="form-row">
+
+                                    <div class="form-group">
+
+                                        <label for="updateDOB">
+                                            Date of Birth
+                                        </label>
+
+                                        <input
+                                            type="date"
+                                            id="updateDOB"
+                                            name="dateOfBirth">
+
+                                    </div>
+
+                                    <div class="form-group">
+
+                                        <label for="updateVision">
+                                            Vision
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="updateVision"
+                                            name="vision"
+                                            maxlength="100"
+                                            placeholder="Example: Normal or 6/6">
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="form-row">
+
+                                    <div class="form-group">
+
+                                        <label for="updateDental">
+                                            Dental Health
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="updateDental"
+                                            name="dentalHealth"
+                                            maxlength="100"
+                                            placeholder="Example: Good or Braces">
+
+                                    </div>
+
+                                    <div class="form-group">
+
+                                        <label for="updateCheckupNote">
+                                            Visit / Checkup Note
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="updateCheckupNote"
+                                            name="checkupNote"
+                                            maxlength="100"
+                                            placeholder="Example: Term 2 Checkup or Annual Physical">
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- Emergency contact -->
+
+                            <div class="form-section">
+
+                                <div class="form-section-heading">
+
+                                    <span class="form-step">04</span>
+
+                                    <div>
+                                        <h4>Emergency Contact</h4>
+                                        <p>Update the guardian contact.</p>
+                                    </div>
+
+                                </div>
+
+                                <div class="form-row">
+
+                                    <div class="form-group">
+
+                                        <label for="updateGuardianName">
+                                            Parent / Guardian Name
+                                            <span class="required">*</span>
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="updateGuardianName"
+                                            name="guardianName"
+                                            maxlength="100"
+                                            placeholder="Guardian name"
+                                            required>
+
+                                    </div>
+
+                                    <div class="form-group">
+
+                                        <label for="updateEmergencyContact">
+                                            Emergency Phone Number
+                                            <span class="required">*</span>
+                                        </label>
+
+                                        <input
+                                            type="tel"
+                                            id="updateEmergencyContact"
+                                            name="emergencyContact"
+                                            maxlength="30"
+                                            placeholder="contact number"
+                                            required>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- Annual review -->
+
+                            <div class="form-section">
+
+                                <div class="form-section-heading">
+
+                                    <span class="form-step">05</span>
+
+                                    <div>
+                                        <h4>Annual Health Review</h4>
+
+                                        <p>
+                                            Record when the health information
+                                            was reviewed.
+                                        </p>
+                                    </div>
+
+                                </div>
+
+                                <div class="form-row">
+
+                                    <div class="form-group">
+
+                                        <label for="updateReviewDate">
+                                            Review Date
+                                            <span class="required">*</span>
+                                        </label>
+
+                                        <input
+                                            type="date"
+                                            id="updateReviewDate"
+                                            name="lastUpdated"
+                                            required>
+
+                                    </div>
+
+                                    <div class="form-group">
+
+                                        <label for="nextReviewDisplay">
+                                            Next Review Due
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="nextReviewDisplay"
+                                            placeholder="Calculated automatically"
+                                            readonly>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="review-note">
+
+                                    <i class="fa-solid fa-calendar-check"></i>
+
+                                    <p>
+                                        Student health records should be
+                                        reviewed at least once every year,
+                                        and sooner if important information changes.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- Form actions -->
+
+                            <div class="form-actions">
+
+                                <button
+                                    type="button"
+                                    class="btn btn-outline"
+                                    id="cancelUpdateBtn">
+
+                                    <i class="fa-solid fa-xmark"></i>
+                                    Cancel
+
+                                </button>
+
+                                <button
+                                    type="submit"
+                                    class="btn btn-primary"
+                                    id="saveHealthRecordBtn">
+
+                                    <i class="fa-solid fa-floppy-disk"></i>
+                                    Save Health Record
+
+                                </button>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ======================================== -->
+                <!-- SCREEN 5: ADD NEW STUDENT                -->
+                <!-- ======================================== -->
+
+                <section
+                    class="page-section"
+                    id="addStudentPage"
+                    aria-labelledby="addStudentHeading"
+                    hidden>
+
+                    <!-- Page Heading -->
+
+                    <div class="page-heading">
+
+                        <div>
+
+                            <span class="page-eyebrow">
+                                STUDENT REGISTRATION
+                            </span>
+
+                            <h2 id="addStudentHeading">
+                                Add New Student
+                            </h2>
+
+                            <p>
+                                Create a new student
+                                health passport.
+                            </p>
+
+                        </div>
+
+                        <button
+                            type="button"
+                            class="btn btn-outline"
+                            id="backFromAddStudentBtn">
+
+                            <i class="fa-solid fa-arrow-left"></i>
+                            Back to Students
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- Privacy Notice -->
+
+                    <div class="nurse-info-banner">
+
+                        <div class="nurse-info-icon">
+                            <i class="fa-solid fa-shield-heart"></i>
+                        </div>
+
+                        <div>
+
+                            <h4>A warm welcome to every student</h4>
+
+                            <p>
+                                A little information, a more complete picture. Add a student's details and create their personal health passport.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Student Registration Form -->
+
+                    <div class="form-card">
+
+                        <div class="form-card-header">
+
+                            <div>
+                                <h3>New Student Health Passport</h3>
+
+                                <p>
+                                    Fill in the details below to create
+                                    a new student record.
+                                </p>
+                            </div>
+
+                            <i class="fa-solid fa-user-plus"></i>
+
+                        </div>
+
+
+                        <form id="addStudentForm">
+
+                            <!-- SECTION 1: STUDENT DETAILS -->
+
+                            <div class="form-section">
+
+                                <div class="form-section-heading">
+
+                                    <span class="form-step">01</span>
+
+                                    <div>
+                                        <h4>Student Information</h4>
+                                        <p>Enter the student's basic details.</p>
+                                    </div>
+
+                                </div>
+
+                                <div class="form-row">
+
+                                    <div class="form-group">
+
+                                        <label for="newStudentName">
+                                            Student Full Name
+                                            <span class="required">*</span>
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="newStudentName"
+                                            name="studentName"
+                                            placeholder="Example: Riya Sharma"
+                                            maxlength="100"
+                                            required>
+
+                                    </div>
+
+                                    <div class="form-group">
+
+                                        <label for="newStudentId">
+                                            Student ID
+                                            <span class="required">*</span>
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="newStudentId"
+                                            name="studentId"
+                                            placeholder="Example: STU-1011"
+                                            maxlength="30"
+                                            pattern="[A-Za-z0-9-]+"
+                                            title="Use letters, numbers, and hyphens only"
+                                            required>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="form-row">
+
+                                    <div class="form-group">
+
+                                        <label for="newStudentGrade">Grade <span class="required">*</span></label>
+<input id="newStudentGrade" list="gradeSuggestions" maxlength="40" placeholder="Choose or type a grade" required>
+</div><div class="form-group">
+<label for="newStudentSection">Section <span class="required">*</span></label>
+<input id="newStudentSection" list="sectionSuggestions" maxlength="40" placeholder="Choose or type a section" required>
+<small>Use any section name, such as A, Blue or Maple.</small>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- SECTION 2: HEALTH INFORMATION -->
+
+                            <div class="form-section">
+
+                                <div class="form-section-heading">
+
+                                    <span class="form-step">02</span>
+
+                                    <div>
+                                        <h4>Health Information</h4>
+
+                                        <p>
+                                            Enter the four medical details
+                                            for the health passport.
+                                        </p>
+                                    </div>
+
+                                </div>
+
+
+                                <div class="form-row">
+
+                                    <div class="form-group">
+
+                                        <label for="newBloodGroup">
+                                            Blood Group
+                                            <span class="required">*</span>
+                                        </label>
+
+                                        <select
+                                            id="newBloodGroup"
+                                            name="bloodGroup"
+                                            required>
+
+                                            <option value="">
+                                                Select Blood Group
+                                            </option>
+
+                                            <option value="A+">A+</option>
+                                            <option value="A-">A-</option>
+                                            <option value="B+">B+</option>
+                                            <option value="B-">B-</option>
+                                            <option value="AB+">AB+</option>
+                                            <option value="AB-">AB-</option>
+                                            <option value="O+">O+</option>
+                                            <option value="O-">O-</option>
+                                            <option value="Unknown">Unknown</option>
+
+                                        </select>
+
+                                    </div>
+
+                                    <div class="form-group">
+
+                                        <label for="newAllergies">
+                                            Allergies
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="newAllergies"
+                                            name="allergies"
+                                            placeholder="Example: Peanuts or None"
+                                            maxlength="200">
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="form-row">
+
+                                    <div class="form-group">
+
+                                        <label for="newConditions">
+                                            Medical Conditions
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="newConditions"
+                                            name="medicalConditions"
+                                            placeholder="Example: Asthma or None"
+                                            maxlength="200">
+
+                                    </div>
+
+                                    <div class="form-group">
+
+                                        <label for="newMedications">
+                                            Current Medications
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="newMedications"
+                                            name="medications"
+                                            placeholder="Example: None"
+                                            maxlength="200">
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="form-row">
+
+                                    <div class="form-group">
+
+                                        <label for="newHeight">
+                                            Height (cm)
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="newHeight"
+                                            name="height"
+                                            placeholder="Example: 142 cm"
+                                            maxlength="20">
+
+                                    </div>
+
+                                    <div class="form-group">
+
+                                        <label for="newWeight">
+                                            Weight (kg)
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="newWeight"
+                                            name="weight"
+                                            placeholder="Example: 35 kg"
+                                            maxlength="20">
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="form-row">
+
+                                    <div class="form-group">
+
+                                        <label for="newDOB">
+                                            Date of Birth
+                                        </label>
+
+                                        <input
+                                            type="date"
+                                            id="newDOB"
+                                            name="dateOfBirth">
+
+                                    </div>
+
+                                    <div class="form-group">
+
+                                        <label for="newVision">
+                                            Vision
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="newVision"
+                                            name="vision"
+                                            placeholder="Example: Normal or 6/6"
+                                            maxlength="100">
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="form-row">
+
+                                    <div class="form-group">
+
+                                        <label for="newDental">
+                                            Dental Health
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="newDental"
+                                            name="dentalHealth"
+                                            placeholder="Example: Good or Braces"
+                                            maxlength="100">
+
+                                    </div>
+
+                                    <div class="form-group">
+                                        <!-- Empty for layout balance -->
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- SECTION 3: EMERGENCY CONTACT -->
+
+                            <div class="form-section">
+
+                                <div class="form-section-heading">
+
+                                    <span class="form-step">03</span>
+
+                                    <div>
+                                        <h4>Emergency Contact</h4>
+
+                                        <p>
+                                            Enter made-up guardian
+                                            contact information.
+                                        </p>
+                                    </div>
+
+                                </div>
+
+
+                                <div class="form-row">
+
+                                    <div class="form-group">
+
+                                        <label for="newGuardianName">
+                                            Parent / Guardian Name
+                                            <span class="required">*</span>
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="newGuardianName"
+                                            name="guardianName"
+                                            placeholder="guardian name"
+                                            maxlength="100"
+                                            required>
+
+                                    </div>
+
+                                    <div class="form-group">
+
+                                        <label for="newEmergencyContact">
+                                            Emergency Phone Number
+                                            <span class="required">*</span>
+                                        </label>
+
+                                        <input
+                                            type="tel"
+                                            id="newEmergencyContact"
+                                            name="emergencyContact"
+                                            placeholder="Enter contact number"
+                                            maxlength="30"
+                                            required>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- SECTION 4: ANNUAL REVIEW -->
+
+                            <div class="form-section">
+
+                                <div class="form-section-heading">
+
+                                    <span class="form-step">04</span>
+
+                                    <div>
+                                        <h4>Annual Health Review</h4>
+
+                                        <p>
+                                            Select the date when the
+                                            record was last reviewed.
+                                        </p>
+                                    </div>
+
+                                </div>
+
+
+                                <div class="form-row">
+
+                                    <div class="form-group">
+
+                                        <label for="newReviewDate">
+                                            Review Date
+                                            <span class="required">*</span>
+                                        </label>
+
+                                        <input
+                                            type="date"
+                                            id="newReviewDate"
+                                            name="lastUpdated"
+                                            required>
+
+                                    </div>
+
+                                    <div class="form-group">
+
+                                        <label for="newNextReviewDisplay">
+                                            Next Review Due
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="newNextReviewDisplay"
+                                            placeholder="Calculated automatically"
+                                            readonly>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="review-note">
+
+                                    <i class="fa-solid fa-calendar-check"></i>
+
+                                    <p>
+                                        This workspace calculates the next
+                                        review date one year after the
+                                        selected review date.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- FORM BUTTONS -->
+
+                            <div class="form-actions">
+
+                                <button
+                                    type="button"
+                                    class="btn btn-outline"
+                                    id="cancelAddStudentBtn">
+
+                                    <i class="fa-solid fa-xmark"></i>
+                                    Cancel
+
+                                </button>
+
+                                <button
+                                    type="submit"
+                                    class="btn btn-primary"
+                                    id="saveNewStudentBtn">
+
+                                    <i class="fa-solid fa-user-check"></i>
+                                    Save New Student
+
+                                </button>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- ========================= -->
+                <!-- APPLICATION FOOTER        -->
+                <!-- ========================= -->
+
+                <footer class="main-footer">
+
+                    <p>
+                        Made with
+                        <i class="fa-solid fa-heart"></i>
+                        for a healthier school
+                    </p>
+
+                    <span>
+                        HealthMate | All Grades
+                        | Student Care Workspace
+                    </span>
+
+                </footer>
+
+            </main>
+
+        </div>
+
+    </div>
+
+
+    <!-- ===================================== -->
+    <!-- TOAST NOTIFICATION                    -->
+    <!-- ===================================== -->
+
+    <div
+        class="toast-notification"
+        id="toastNotification"
+        role="status"
+        aria-live="polite"
+        hidden>
+
+        <div class="toast-icon">
+            <i class="fa-solid fa-circle-check"></i>
+        </div>
+
+        <div class="toast-content">
+            <strong id="toastTitle">Success!</strong>
+            <p id="toastMessage">Action completed.</p>
+        </div>
+
+        <button
+            type="button"
+            class="toast-close"
+            id="toastCloseBtn"
+            aria-label="Close notification">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    </div>
+
+<datalist id="gradeSuggestions"></datalist><datalist id="sectionSuggestions"></datalist>
+<dialog id="deleteStudentDialog" aria-labelledby="deleteDialogTitle" aria-describedby="deleteDialogDescription">
+<form method="dialog"><span class="scope-label">STUDENT RECORD</span><h2 id="deleteDialogTitle">Delete student?</h2>
+<p id="deleteDialogDescription"></p><p>This removes their health passport from this browser. This cannot be undone.</p>
+<div class="dialog-actions"><button class="btn btn-outline" value="cancel" autofocus>Keep Student</button><button type="button" class="btn btn-danger" id="confirmDeleteBtn">Delete Student</button></div></form>
+</dialog>
+
+<!-- Emergency Medical QR Dialog -->
+<dialog id="emergencyQrDialog" class="emergency-modal" aria-labelledby="emergencyQrTitle">
+    <div class="emergency-dialog-card">
+        <div class="emergency-dialog-header">
+            <div>
+                <span class="scope-label"><i class="fa-solid fa-shield-heart"></i> EMERGENCY MEDICAL ID</span>
+                <h2 id="emergencyQrTitle">Student Medical QR Code</h2>
+            </div>
+            <button type="button" class="btn-close-modal" id="closeEmergencyQrBtn" aria-label="Close emergency ID dialog">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="emergency-dialog-body">
+            <div class="emergency-qr-container" id="largeQrBox">
+                <!-- Large SVG QR will render here -->
+            </div>
+            <div class="emergency-details-panel" id="emergencyQrSummary">
+                <!-- Summary text will render here -->
+            </div>
+        </div>
+        <div class="emergency-dialog-actions">
+            <button type="button" class="btn btn-outline" id="printQrCardBtn">
+                <i class="fa-solid fa-print"></i>
+                Print Emergency Card
+            </button>
+            <button type="button" class="btn btn-primary" id="doneEmergencyQrBtn">
+                Close
+            </button>
+        </div>
+    </div>
+</dialog>
+
+<!-- Batch Print Container for multi-card printing -->
+<div class="batch-print-wrapper" id="batchPrintWrapper" hidden></div>
+</body>
+</html>

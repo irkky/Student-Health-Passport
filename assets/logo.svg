@@ -1,0 +1,69 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="240"
+     height="240"
+     viewBox="0 0 240 240"
+     role="img"
+     aria-labelledby="logoTitle logoDesc">
+
+  <title id="logoTitle">HealthMate Logo</title>
+
+  <desc id="logoDesc">
+    A blue medical shield containing a white heart
+    and a blue heartbeat line, representing student
+    health, safety, and care.
+  </desc>
+
+  <defs>
+    <linearGradient id="logoGradient"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Blue rounded background -->
+  <rect x="12"
+        y="12"
+        width="216"
+        height="216"
+        rx="48"
+        fill="url(#logoGradient)"/>
+
+  <!-- Protective shield -->
+  <path d="M120 46
+           L183 70
+           V116
+           C183 158 157 185 120 200
+           C83 185 57 158 57 116
+           V70 Z"
+        fill="#FFFFFF"
+        fill-opacity="0.19"
+        stroke="#FFFFFF"
+        stroke-width="5"
+        stroke-linejoin="round"/>
+
+  <!-- White heart -->
+  <path d="M120 162
+           C105 148 79 131 79 109
+           C79 90 103 84 120 103
+           C137 84 161 90 161 109
+           C161 131 135 148 120 162 Z"
+        fill="#FFFFFF"/>
+
+  <!-- Heartbeat line -->
+  <path d="M83 123
+           H101
+           L110 109
+           L120 136
+           L129 117
+           L136 123
+           H157"
+        fill="none"
+        stroke="#2563EB"
+        stroke-width="5"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+</svg>

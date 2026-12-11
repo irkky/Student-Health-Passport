@@ -1,0 +1,1732 @@
+[
+  {
+    "id": "STU-1001",
+    "name": "Aarav Sharma",
+    "class": "6-A",
+    "bloodGroup": "B+",
+    "allergies": "Peanuts",
+    "medicalConditions": "Asthma",
+    "medications": "Inhaler",
+    "guardianName": "Rohan Sharma",
+    "emergencyContact": "00000-00001",
+    "lastUpdated": "2026-06-15",
+    "height": "148 cm",
+    "weight": "38 kg",
+    "dateOfBirth": "2014-09-12",
+    "vision": "6/6",
+    "dentalHealth": "Good",
+    "vitalsHistory": [
+      {
+        "date": "2025-06-12",
+        "height": "142 cm",
+        "weight": "34 kg",
+        "bmi": "16.9 (Mild Thinness)",
+        "notes": "Grade 5 Annual Checkup"
+      },
+      {
+        "date": "2026-06-15",
+        "height": "148 cm",
+        "weight": "38 kg",
+        "bmi": "17.3 (Normal)",
+        "notes": "Grade 6 Annual Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1002",
+    "name": "Ananya Verma",
+    "class": "6-A",
+    "bloodGroup": "O+",
+    "allergies": "None",
+    "medicalConditions": "None",
+    "medications": "None",
+    "guardianName": "Priya Verma",
+    "emergencyContact": "00000-00002",
+    "lastUpdated": "2026-07-10",
+    "height": "145 cm",
+    "weight": "36 kg",
+    "dateOfBirth": "2014-11-25",
+    "vision": "Normal",
+    "dentalHealth": "Braces",
+    "vitalsHistory": [
+      {
+        "date": "2025-07-08",
+        "height": "139 cm",
+        "weight": "32 kg",
+        "bmi": "16.6 (Mild Thinness)",
+        "notes": "Annual Physical"
+      },
+      {
+        "date": "2026-07-10",
+        "height": "145 cm",
+        "weight": "36 kg",
+        "bmi": "17.1 (Normal)",
+        "notes": "Annual Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1003",
+    "name": "Vihaan Gupta",
+    "class": "6-A",
+    "bloodGroup": "A+",
+    "allergies": "Dust",
+    "medicalConditions": "None",
+    "medications": "None",
+    "guardianName": "Rahul Gupta",
+    "emergencyContact": "00000-00003",
+    "lastUpdated": "2025-08-12",
+    "height": "142 cm",
+    "weight": "35 kg",
+    "dateOfBirth": "2014-05-08",
+    "vision": "Needs Glasses",
+    "dentalHealth": "Good",
+    "vitalsHistory": [
+      {
+        "date": "2024-08-10",
+        "height": "136 cm",
+        "weight": "31 kg",
+        "bmi": "16.8 (Mild Thinness)",
+        "notes": "Grade 5 Checkup"
+      },
+      {
+        "date": "2025-08-12",
+        "height": "142 cm",
+        "weight": "35 kg",
+        "bmi": "17.4 (Normal)",
+        "notes": "Annual Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1004",
+    "name": "Diya Patel",
+    "class": "6-B",
+    "bloodGroup": "AB+",
+    "allergies": "Milk",
+    "medicalConditions": "Lactose Intolerance",
+    "medications": "None",
+    "guardianName": "Meera Patel",
+    "emergencyContact": "00000-00004",
+    "lastUpdated": "2026-04-20",
+    "height": "140 cm",
+    "weight": "33 kg",
+    "dateOfBirth": "2015-01-14",
+    "vision": "6/6",
+    "dentalHealth": "Cavity Treatment",
+    "vitalsHistory": [
+      {
+        "date": "2025-04-18",
+        "height": "135 cm",
+        "weight": "29 kg",
+        "bmi": "15.9 (Underweight)",
+        "notes": "Routine Physical"
+      },
+      {
+        "date": "2026-04-20",
+        "height": "140 cm",
+        "weight": "33 kg",
+        "bmi": "16.8 (Mild Thinness)",
+        "notes": "Grade 6 Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1005",
+    "name": "Kabir Singh",
+    "class": "6-B",
+    "bloodGroup": "O-",
+    "allergies": "None",
+    "medicalConditions": "None",
+    "medications": "None",
+    "guardianName": "Amit Singh",
+    "emergencyContact": "00000-00005",
+    "lastUpdated": "2025-09-05",
+    "height": "150 cm",
+    "weight": "40 kg",
+    "dateOfBirth": "2014-03-22",
+    "vision": "Normal",
+    "dentalHealth": "Good",
+    "vitalsHistory": [
+      {
+        "date": "2024-09-02",
+        "height": "144 cm",
+        "weight": "36 kg",
+        "bmi": "17.4 (Normal)",
+        "notes": "Sports Screening"
+      },
+      {
+        "date": "2025-09-05",
+        "height": "150 cm",
+        "weight": "40 kg",
+        "bmi": "17.8 (Normal)",
+        "notes": "Annual Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1006",
+    "name": "Sara Khan",
+    "class": "6-B",
+    "bloodGroup": "A-",
+    "allergies": "Pollen",
+    "medicalConditions": "Seasonal Allergic Rhinitis",
+    "medications": "Antihistamine",
+    "guardianName": "Farah Khan",
+    "emergencyContact": "00000-00006",
+    "lastUpdated": "2026-03-18",
+    "height": "143 cm",
+    "weight": "34 kg",
+    "dateOfBirth": "2014-07-30",
+    "vision": "6/9",
+    "dentalHealth": "Good",
+    "vitalsHistory": [
+      {
+        "date": "2025-03-15",
+        "height": "138 cm",
+        "weight": "30 kg",
+        "bmi": "15.8 (Underweight)",
+        "notes": "Term Checkup"
+      },
+      {
+        "date": "2026-03-18",
+        "height": "143 cm",
+        "weight": "34 kg",
+        "bmi": "16.6 (Mild Thinness)",
+        "notes": "Annual Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1007",
+    "name": "Aditya Mehta",
+    "class": "6-C",
+    "bloodGroup": "B-",
+    "allergies": "None",
+    "medicalConditions": "None",
+    "medications": "None",
+    "guardianName": "Neha Mehta",
+    "emergencyContact": "00000-00007",
+    "lastUpdated": "2026-08-01",
+    "height": "146 cm",
+    "weight": "37 kg",
+    "dateOfBirth": "2014-12-05",
+    "vision": "Normal",
+    "dentalHealth": "Braces",
+    "vitalsHistory": [
+      {
+        "date": "2025-08-05",
+        "height": "140 cm",
+        "weight": "33 kg",
+        "bmi": "16.8 (Mild Thinness)",
+        "notes": "Routine Checkup"
+      },
+      {
+        "date": "2026-08-01",
+        "height": "146 cm",
+        "weight": "37 kg",
+        "bmi": "17.4 (Normal)",
+        "notes": "Annual Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1008",
+    "name": "Ishita Roy",
+    "class": "6-C",
+    "bloodGroup": "AB-",
+    "allergies": "Eggs",
+    "medicalConditions": "Eczema",
+    "medications": "Moisturizing Cream",
+    "guardianName": "Sanjay Roy",
+    "emergencyContact": "00000-00008",
+    "lastUpdated": "2025-07-25",
+    "height": "139 cm",
+    "weight": "32 kg",
+    "dateOfBirth": "2015-02-18",
+    "vision": "Needs Glasses",
+    "dentalHealth": "Good",
+    "vitalsHistory": [
+      {
+        "date": "2024-07-20",
+        "height": "134 cm",
+        "weight": "28 kg",
+        "bmi": "15.6 (Underweight)",
+        "notes": "Routine Checkup"
+      },
+      {
+        "date": "2025-07-25",
+        "height": "139 cm",
+        "weight": "32 kg",
+        "bmi": "16.6 (Mild Thinness)",
+        "notes": "Annual Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1009",
+    "name": "Reyansh Joshi",
+    "class": "6-C",
+    "bloodGroup": "B+",
+    "allergies": "None",
+    "medicalConditions": "None",
+    "medications": "None",
+    "guardianName": "Kavita Joshi",
+    "emergencyContact": "00000-00009",
+    "lastUpdated": "2026-09-12",
+    "height": "152 cm",
+    "weight": "41 kg",
+    "dateOfBirth": "2014-04-10",
+    "vision": "6/6",
+    "dentalHealth": "Cavity Treatment",
+    "vitalsHistory": [
+      {
+        "date": "2025-09-10",
+        "height": "145 cm",
+        "weight": "36 kg",
+        "bmi": "17.1 (Normal)",
+        "notes": "Grade 5 Routine"
+      },
+      {
+        "date": "2026-09-12",
+        "height": "152 cm",
+        "weight": "41 kg",
+        "bmi": "17.7 (Normal)",
+        "notes": "Grade 6 Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1010",
+    "name": "Myra Kapoor",
+    "class": "6-A",
+    "bloodGroup": "O+",
+    "allergies": "Strawberries",
+    "medicalConditions": "None",
+    "medications": "None",
+    "guardianName": "Ritika Kapoor",
+    "emergencyContact": "00000-00010",
+    "lastUpdated": "2025-10-10",
+    "height": "144 cm",
+    "weight": "35 kg",
+    "dateOfBirth": "2014-08-19",
+    "vision": "Normal",
+    "dentalHealth": "Good",
+    "vitalsHistory": [
+      {
+        "date": "2024-10-05",
+        "height": "138 cm",
+        "weight": "31 kg",
+        "bmi": "16.3 (Mild Thinness)",
+        "notes": "General Physical"
+      },
+      {
+        "date": "2025-10-10",
+        "height": "144 cm",
+        "weight": "35 kg",
+        "bmi": "16.9 (Mild Thinness)",
+        "notes": "Annual Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1011",
+    "name": "Aditi Rao",
+    "class": "Nursery-A",
+    "grade": "Nursery",
+    "section": "A",
+    "bloodGroup": "A+",
+    "allergies": "None",
+    "medicalConditions": "None",
+    "medications": "None",
+    "guardianName": "Meera Rao",
+    "emergencyContact": "00000-00011",
+    "lastUpdated": "2025-01-08",
+    "height": "102 cm",
+    "weight": "14 kg",
+    "dateOfBirth": "2022-01-03",
+    "vision": "6/6",
+    "dentalHealth": "Good",
+    "vitalsHistory": [
+      {
+        "date": "2024-01-08",
+        "height": "97 cm",
+        "weight": "14 kg",
+        "bmi": "14.9 (Underweight)",
+        "notes": "Admission Baseline Annual Checkup"
+      },
+      {
+        "date": "2025-01-08",
+        "height": "102 cm",
+        "weight": "14 kg",
+        "bmi": "13.5 (Underweight)",
+        "notes": "Nursery Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1012",
+    "name": "Arjun Nair",
+    "class": "Nursery-B",
+    "grade": "Nursery",
+    "section": "B",
+    "bloodGroup": "B+",
+    "allergies": "Dust",
+    "medicalConditions": "None",
+    "medications": "None",
+    "guardianName": "Suresh Nair",
+    "emergencyContact": "00000-00012",
+    "lastUpdated": "2026-04-13",
+    "height": "103 cm",
+    "weight": "15 kg",
+    "dateOfBirth": "2022-02-10",
+    "vision": "Normal",
+    "dentalHealth": "Good",
+    "vitalsHistory": [
+      {
+        "date": "2025-04-13",
+        "height": "97 cm",
+        "weight": "14 kg",
+        "bmi": "14.9 (Underweight)",
+        "notes": "Admission Baseline Annual Checkup"
+      },
+      {
+        "date": "2026-04-13",
+        "height": "103 cm",
+        "weight": "15 kg",
+        "bmi": "14.1 (Underweight)",
+        "notes": "Nursery Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1013",
+    "name": "Meher Kaur",
+    "class": "LKG-A",
+    "grade": "LKG",
+    "section": "A",
+    "bloodGroup": "O+",
+    "allergies": "Peanuts",
+    "medicalConditions": "Asthma",
+    "medications": "Inhaler",
+    "guardianName": "Gurpreet Kaur",
+    "emergencyContact": "00000-00013",
+    "lastUpdated": "2026-07-18",
+    "height": "110 cm",
+    "weight": "18 kg",
+    "dateOfBirth": "2021-03-17",
+    "vision": "Needs Glasses",
+    "dentalHealth": "Braces",
+    "vitalsHistory": [
+      {
+        "date": "2025-07-18",
+        "height": "105 cm",
+        "weight": "15 kg",
+        "bmi": "13.6 (Underweight)",
+        "notes": "Nursery Annual Checkup"
+      },
+      {
+        "date": "2026-07-18",
+        "height": "110 cm",
+        "weight": "18 kg",
+        "bmi": "14.9 (Underweight)",
+        "notes": "Grade LKG Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1014",
+    "name": "Vivaan Iyer",
+    "class": "LKG-B",
+    "grade": "LKG",
+    "section": "B",
+    "bloodGroup": "AB+",
+    "allergies": "Milk",
+    "medicalConditions": "Lactose Intolerance",
+    "medications": "None",
+    "guardianName": "Lakshmi Iyer",
+    "emergencyContact": "00000-00014",
+    "lastUpdated": "2026-10-23",
+    "height": "111 cm",
+    "weight": "19 kg",
+    "dateOfBirth": "2021-04-24",
+    "vision": "Corrected Vision",
+    "dentalHealth": "Retainer",
+    "vitalsHistory": [
+      {
+        "date": "2025-10-23",
+        "height": "105 cm",
+        "weight": "15 kg",
+        "bmi": "13.6 (Underweight)",
+        "notes": "Nursery Annual Checkup"
+      },
+      {
+        "date": "2026-10-23",
+        "height": "111 cm",
+        "weight": "19 kg",
+        "bmi": "15.4 (Underweight)",
+        "notes": "Grade LKG Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1015",
+    "name": "Tara Bose",
+    "class": "UKG-A",
+    "grade": "UKG",
+    "section": "A",
+    "bloodGroup": "A-",
+    "allergies": "Pollen",
+    "medicalConditions": "Seasonal Allergic Rhinitis",
+    "medications": "Antihistamine",
+    "guardianName": "Ananya Bose",
+    "emergencyContact": "00000-00015",
+    "lastUpdated": "2026-03-09",
+    "height": "118 cm",
+    "weight": "22 kg",
+    "dateOfBirth": "2020-05-07",
+    "vision": "6/6",
+    "dentalHealth": "Cavity Treatment",
+    "vitalsHistory": [
+      {
+        "date": "2025-03-09",
+        "height": "113 cm",
+        "weight": "19 kg",
+        "bmi": "14.9 (Underweight)",
+        "notes": "LKG Annual Checkup"
+      },
+      {
+        "date": "2026-03-09",
+        "height": "118 cm",
+        "weight": "22 kg",
+        "bmi": "15.8 (Underweight)",
+        "notes": "Grade UKG Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1016",
+    "name": "Rohan Das",
+    "class": "UKG-B",
+    "grade": "UKG",
+    "section": "B",
+    "bloodGroup": "B-",
+    "allergies": "Eggs",
+    "medicalConditions": "Eczema",
+    "medications": "Topical Cream",
+    "guardianName": "Madhav Das",
+    "emergencyContact": "00000-00016",
+    "lastUpdated": "2026-06-14",
+    "height": "114 cm",
+    "weight": "23 kg",
+    "dateOfBirth": "2020-06-14",
+    "vision": "Normal",
+    "dentalHealth": "Needs Follow-up",
+    "vitalsHistory": [
+      {
+        "date": "2025-06-14",
+        "height": "108 cm",
+        "weight": "19 kg",
+        "bmi": "16.3 (Mild Thinness)",
+        "notes": "LKG Annual Checkup"
+      },
+      {
+        "date": "2026-06-14",
+        "height": "114 cm",
+        "weight": "23 kg",
+        "bmi": "17.7 (Normal)",
+        "notes": "Grade UKG Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1017",
+    "name": "Kiara Menon",
+    "class": "1-A",
+    "grade": "1",
+    "section": "A",
+    "bloodGroup": "O-",
+    "allergies": "None",
+    "medicalConditions": "Migraine",
+    "medications": "Prescribed Migraine Medicine",
+    "guardianName": "Rekha Menon",
+    "emergencyContact": "00000-00017",
+    "lastUpdated": "2025-09-19",
+    "height": "120 cm",
+    "weight": "28 kg",
+    "dateOfBirth": "2019-07-21",
+    "vision": "Needs Glasses",
+    "dentalHealth": "Good",
+    "vitalsHistory": [
+      {
+        "date": "2024-09-19",
+        "height": "115 cm",
+        "weight": "25 kg",
+        "bmi": "18.9 (Normal)",
+        "notes": "UKG Annual Checkup"
+      },
+      {
+        "date": "2025-09-19",
+        "height": "120 cm",
+        "weight": "28 kg",
+        "bmi": "19.4 (Normal)",
+        "notes": "Grade 1 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1018",
+    "name": "Advik Bhat",
+    "class": "1-B",
+    "grade": "1",
+    "section": "B",
+    "bloodGroup": "AB-",
+    "allergies": "Soy",
+    "medicalConditions": "Anaemia",
+    "medications": "Iron Supplement",
+    "guardianName": "Sunita Bhat",
+    "emergencyContact": "00000-00018",
+    "lastUpdated": "2026-02-24",
+    "height": "121 cm",
+    "weight": "22 kg",
+    "dateOfBirth": "2019-08-04",
+    "vision": "Corrected Vision",
+    "dentalHealth": "Good",
+    "vitalsHistory": [
+      {
+        "date": "2025-02-24",
+        "height": "115 cm",
+        "weight": "18 kg",
+        "bmi": "13.6 (Underweight)",
+        "notes": "UKG Annual Checkup"
+      },
+      {
+        "date": "2026-02-24",
+        "height": "121 cm",
+        "weight": "22 kg",
+        "bmi": "15.0 (Underweight)",
+        "notes": "Grade 1 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1019",
+    "name": "Saanvi Kulkarni",
+    "class": "2-A",
+    "grade": "2",
+    "section": "A",
+    "bloodGroup": "A+",
+    "allergies": "Shellfish",
+    "medicalConditions": "None",
+    "medications": "Emergency Auto-Injector",
+    "guardianName": "Prakash Kulkarni",
+    "emergencyContact": "00000-00019",
+    "lastUpdated": "2026-05-10",
+    "height": "126 cm",
+    "weight": "26 kg",
+    "dateOfBirth": "2018-09-11",
+    "vision": "6/6",
+    "dentalHealth": "Braces",
+    "vitalsHistory": [
+      {
+        "date": "2025-05-10",
+        "height": "121 cm",
+        "weight": "23 kg",
+        "bmi": "15.7 (Underweight)",
+        "notes": "Grade 1 Annual Checkup"
+      },
+      {
+        "date": "2026-05-10",
+        "height": "126 cm",
+        "weight": "26 kg",
+        "bmi": "16.4 (Mild Thinness)",
+        "notes": "Grade 2 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1020",
+    "name": "Neil Chawla",
+    "class": "2-B",
+    "grade": "2",
+    "section": "B",
+    "bloodGroup": "B+",
+    "allergies": "Latex",
+    "medicalConditions": "Contact Dermatitis",
+    "medications": "Barrier Cream",
+    "guardianName": "Deepa Chawla",
+    "emergencyContact": "00000-00020",
+    "lastUpdated": "2026-08-15",
+    "height": "127 cm",
+    "weight": "27 kg",
+    "dateOfBirth": "2018-10-18",
+    "vision": "Normal",
+    "dentalHealth": "Retainer",
+    "vitalsHistory": [
+      {
+        "date": "2025-08-15",
+        "height": "121 cm",
+        "weight": "23 kg",
+        "bmi": "15.7 (Underweight)",
+        "notes": "Grade 1 Annual Checkup"
+      },
+      {
+        "date": "2026-08-15",
+        "height": "127 cm",
+        "weight": "27 kg",
+        "bmi": "16.7 (Mild Thinness)",
+        "notes": "Grade 2 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1021",
+    "name": "Zoya Ali",
+    "class": "3-A",
+    "grade": "3",
+    "section": "A",
+    "bloodGroup": "O+",
+    "allergies": "Bee Stings",
+    "medicalConditions": "Severe Allergy",
+    "medications": "Emergency Auto-Injector",
+    "guardianName": "Sameer Ali",
+    "emergencyContact": "00000-00021",
+    "lastUpdated": "2026-01-20",
+    "height": "128 cm",
+    "weight": "32 kg",
+    "dateOfBirth": "2017-11-25",
+    "vision": "Needs Glasses",
+    "dentalHealth": "Cavity Treatment",
+    "vitalsHistory": [
+      {
+        "date": "2025-01-20",
+        "height": "123 cm",
+        "weight": "29 kg",
+        "bmi": "19.2 (Normal)",
+        "notes": "Grade 2 Annual Checkup"
+      },
+      {
+        "date": "2026-01-20",
+        "height": "128 cm",
+        "weight": "32 kg",
+        "bmi": "19.5 (Normal)",
+        "notes": "Grade 3 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1022",
+    "name": "Atharv Mishra",
+    "class": "3-B",
+    "grade": "3",
+    "section": "B",
+    "bloodGroup": "AB+",
+    "allergies": "None",
+    "medicalConditions": "None",
+    "medications": "None",
+    "guardianName": "Pooja Mishra",
+    "emergencyContact": "00000-00022",
+    "lastUpdated": "2026-04-25",
+    "height": "129 cm",
+    "weight": "33 kg",
+    "dateOfBirth": "2017-12-08",
+    "vision": "Corrected Vision",
+    "dentalHealth": "Needs Follow-up",
+    "vitalsHistory": [
+      {
+        "date": "2025-04-25",
+        "height": "123 cm",
+        "weight": "29 kg",
+        "bmi": "19.2 (Normal)",
+        "notes": "Grade 2 Annual Checkup"
+      },
+      {
+        "date": "2026-04-25",
+        "height": "129 cm",
+        "weight": "33 kg",
+        "bmi": "19.8 (Normal)",
+        "notes": "Grade 3 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1023",
+    "name": "Naina Reddy",
+    "class": "4-A",
+    "grade": "4",
+    "section": "A",
+    "bloodGroup": "A-",
+    "allergies": "None",
+    "medicalConditions": "None",
+    "medications": "None",
+    "guardianName": "Kiran Reddy",
+    "emergencyContact": "00000-00023",
+    "lastUpdated": "2025-07-11",
+    "height": "135 cm",
+    "weight": "38 kg",
+    "dateOfBirth": "2016-01-15",
+    "vision": "6/6",
+    "dentalHealth": "Good",
+    "vitalsHistory": [
+      {
+        "date": "2024-07-11",
+        "height": "130 cm",
+        "weight": "35 kg",
+        "bmi": "20.7 (Normal)",
+        "notes": "Grade 3 Annual Checkup"
+      },
+      {
+        "date": "2025-07-11",
+        "height": "135 cm",
+        "weight": "38 kg",
+        "bmi": "20.9 (Normal)",
+        "notes": "Grade 4 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1024",
+    "name": "Dhruv Saxena",
+    "class": "4-B",
+    "grade": "4",
+    "section": "B",
+    "bloodGroup": "B-",
+    "allergies": "Dust",
+    "medicalConditions": "None",
+    "medications": "None",
+    "guardianName": "Vandana Saxena",
+    "emergencyContact": "00000-00024",
+    "lastUpdated": "2026-10-16",
+    "height": "136 cm",
+    "weight": "39 kg",
+    "dateOfBirth": "2016-02-22",
+    "vision": "Normal",
+    "dentalHealth": "Good",
+    "vitalsHistory": [
+      {
+        "date": "2025-10-16",
+        "height": "130 cm",
+        "weight": "35 kg",
+        "bmi": "20.7 (Normal)",
+        "notes": "Grade 3 Annual Checkup"
+      },
+      {
+        "date": "2026-10-16",
+        "height": "136 cm",
+        "weight": "39 kg",
+        "bmi": "21.1 (Normal)",
+        "notes": "Grade 4 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1025",
+    "name": "Kavya Pillai",
+    "class": "5-A",
+    "grade": "5",
+    "section": "A",
+    "bloodGroup": "O-",
+    "allergies": "Peanuts",
+    "medicalConditions": "Asthma",
+    "medications": "Inhaler",
+    "guardianName": "Anil Pillai",
+    "emergencyContact": "00000-00025",
+    "lastUpdated": "2026-03-21",
+    "height": "142 cm",
+    "weight": "37 kg",
+    "dateOfBirth": "2015-03-05",
+    "vision": "Needs Glasses",
+    "dentalHealth": "Braces",
+    "vitalsHistory": [
+      {
+        "date": "2025-03-21",
+        "height": "137 cm",
+        "weight": "34 kg",
+        "bmi": "18.1 (Normal)",
+        "notes": "Grade 4 Annual Checkup"
+      },
+      {
+        "date": "2026-03-21",
+        "height": "142 cm",
+        "weight": "37 kg",
+        "bmi": "18.3 (Normal)",
+        "notes": "Grade 5 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1026",
+    "name": "Yuvan Sethi",
+    "class": "5-B",
+    "grade": "5",
+    "section": "B",
+    "bloodGroup": "AB-",
+    "allergies": "Milk",
+    "medicalConditions": "Lactose Intolerance",
+    "medications": "None",
+    "guardianName": "Neetu Sethi",
+    "emergencyContact": "00000-00026",
+    "lastUpdated": "2026-06-26",
+    "height": "138 cm",
+    "weight": "38 kg",
+    "dateOfBirth": "2015-04-12",
+    "vision": "Corrected Vision",
+    "dentalHealth": "Retainer",
+    "vitalsHistory": [
+      {
+        "date": "2025-06-26",
+        "height": "132 cm",
+        "weight": "34 kg",
+        "bmi": "19.5 (Normal)",
+        "notes": "Grade 4 Annual Checkup"
+      },
+      {
+        "date": "2026-06-26",
+        "height": "138 cm",
+        "weight": "38 kg",
+        "bmi": "20.0 (Normal)",
+        "notes": "Grade 5 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1027",
+    "name": "Riya Banerjee",
+    "class": "7-A",
+    "grade": "7",
+    "section": "A",
+    "bloodGroup": "A+",
+    "allergies": "Pollen",
+    "medicalConditions": "Seasonal Allergic Rhinitis",
+    "medications": "Antihistamine",
+    "guardianName": "Sanjay Banerjee",
+    "emergencyContact": "00000-00027",
+    "lastUpdated": "2026-09-12",
+    "height": "148 cm",
+    "weight": "46 kg",
+    "dateOfBirth": "2013-05-19",
+    "vision": "6/6",
+    "dentalHealth": "Cavity Treatment",
+    "vitalsHistory": [
+      {
+        "date": "2025-09-12",
+        "height": "143 cm",
+        "weight": "43 kg",
+        "bmi": "21.0 (Normal)",
+        "notes": "Grade 6 Annual Checkup"
+      },
+      {
+        "date": "2026-09-12",
+        "height": "148 cm",
+        "weight": "46 kg",
+        "bmi": "21.0 (Normal)",
+        "notes": "Grade 7 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1028",
+    "name": "Arnav Deshmukh",
+    "class": "7-B",
+    "grade": "7",
+    "section": "B",
+    "bloodGroup": "B+",
+    "allergies": "Eggs",
+    "medicalConditions": "Eczema",
+    "medications": "Topical Cream",
+    "guardianName": "Asha Deshmukh",
+    "emergencyContact": "00000-00028",
+    "lastUpdated": "2026-02-17",
+    "height": "149 cm",
+    "weight": "47 kg",
+    "dateOfBirth": "2013-06-26",
+    "vision": "Normal",
+    "dentalHealth": "Needs Follow-up",
+    "vitalsHistory": [
+      {
+        "date": "2025-02-17",
+        "height": "143 cm",
+        "weight": "43 kg",
+        "bmi": "21.0 (Normal)",
+        "notes": "Grade 6 Annual Checkup"
+      },
+      {
+        "date": "2026-02-17",
+        "height": "149 cm",
+        "weight": "47 kg",
+        "bmi": "21.2 (Normal)",
+        "notes": "Grade 7 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1029",
+    "name": "Samaira Jain",
+    "class": "8-A",
+    "grade": "8",
+    "section": "A",
+    "bloodGroup": "O+",
+    "allergies": "None",
+    "medicalConditions": "Migraine",
+    "medications": "Prescribed Migraine Medicine",
+    "guardianName": "Rakesh Jain",
+    "emergencyContact": "00000-00029",
+    "lastUpdated": "2025-05-22",
+    "height": "155 cm",
+    "weight": "52 kg",
+    "dateOfBirth": "2012-07-09",
+    "vision": "Needs Glasses",
+    "dentalHealth": "Good",
+    "vitalsHistory": [
+      {
+        "date": "2024-05-22",
+        "height": "150 cm",
+        "weight": "49 kg",
+        "bmi": "21.8 (Normal)",
+        "notes": "Grade 7 Annual Checkup"
+      },
+      {
+        "date": "2025-05-22",
+        "height": "155 cm",
+        "weight": "52 kg",
+        "bmi": "21.6 (Normal)",
+        "notes": "Grade 8 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1030",
+    "name": "Om Prakash",
+    "class": "8-B",
+    "grade": "8",
+    "section": "B",
+    "bloodGroup": "AB+",
+    "allergies": "Soy",
+    "medicalConditions": "Anaemia",
+    "medications": "Iron Supplement",
+    "guardianName": "Shalini Prakash",
+    "emergencyContact": "00000-00030",
+    "lastUpdated": "2026-08-08",
+    "height": "156 cm",
+    "weight": "53 kg",
+    "dateOfBirth": "2012-08-16",
+    "vision": "Corrected Vision",
+    "dentalHealth": "Good",
+    "vitalsHistory": [
+      {
+        "date": "2025-08-08",
+        "height": "150 cm",
+        "weight": "49 kg",
+        "bmi": "21.8 (Normal)",
+        "notes": "Grade 7 Annual Checkup"
+      },
+      {
+        "date": "2026-08-08",
+        "height": "156 cm",
+        "weight": "53 kg",
+        "bmi": "21.8 (Normal)",
+        "notes": "Grade 8 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1031",
+    "name": "Ira Malhotra",
+    "class": "9-A",
+    "grade": "9",
+    "section": "A",
+    "bloodGroup": "A-",
+    "allergies": "Shellfish",
+    "medicalConditions": "None",
+    "medications": "Emergency Auto-Injector",
+    "guardianName": "Manish Malhotra",
+    "emergencyContact": "00000-00031",
+    "lastUpdated": "2026-01-13",
+    "height": "156 cm",
+    "weight": "57 kg",
+    "dateOfBirth": "2011-09-23",
+    "vision": "6/6",
+    "dentalHealth": "Braces",
+    "vitalsHistory": [
+      {
+        "date": "2025-01-13",
+        "height": "151 cm",
+        "weight": "54 kg",
+        "bmi": "23.7 (Normal)",
+        "notes": "Grade 8 Annual Checkup"
+      },
+      {
+        "date": "2026-01-13",
+        "height": "156 cm",
+        "weight": "57 kg",
+        "bmi": "23.4 (Normal)",
+        "notes": "Grade 9 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1032",
+    "name": "Shaurya Tiwari",
+    "class": "9-B",
+    "grade": "9",
+    "section": "B",
+    "bloodGroup": "B-",
+    "allergies": "Latex",
+    "medicalConditions": "Contact Dermatitis",
+    "medications": "Barrier Cream",
+    "guardianName": "Renu Tiwari",
+    "emergencyContact": "00000-00032",
+    "lastUpdated": "2026-04-18",
+    "height": "157 cm",
+    "weight": "51 kg",
+    "dateOfBirth": "2011-10-06",
+    "vision": "Normal",
+    "dentalHealth": "Retainer",
+    "vitalsHistory": [
+      {
+        "date": "2025-04-18",
+        "height": "151 cm",
+        "weight": "47 kg",
+        "bmi": "20.6 (Normal)",
+        "notes": "Grade 8 Annual Checkup"
+      },
+      {
+        "date": "2026-04-18",
+        "height": "157 cm",
+        "weight": "51 kg",
+        "bmi": "20.7 (Normal)",
+        "notes": "Grade 9 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1033",
+    "name": "Avni Dubey",
+    "class": "10-A",
+    "grade": "10",
+    "section": "A",
+    "bloodGroup": "O-",
+    "allergies": "Bee Stings",
+    "medicalConditions": "Severe Allergy",
+    "medications": "Emergency Auto-Injector",
+    "guardianName": "Vikas Dubey",
+    "emergencyContact": "00000-00033",
+    "lastUpdated": "2026-07-23",
+    "height": "163 cm",
+    "weight": "56 kg",
+    "dateOfBirth": "2010-11-13",
+    "vision": "Needs Glasses",
+    "dentalHealth": "Cavity Treatment",
+    "vitalsHistory": [
+      {
+        "date": "2025-07-23",
+        "height": "158 cm",
+        "weight": "53 kg",
+        "bmi": "21.2 (Normal)",
+        "notes": "Grade 9 Annual Checkup"
+      },
+      {
+        "date": "2026-07-23",
+        "height": "163 cm",
+        "weight": "56 kg",
+        "bmi": "21.1 (Normal)",
+        "notes": "Grade 10 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1034",
+    "name": "Krish Bansal",
+    "class": "10-B",
+    "grade": "10",
+    "section": "B",
+    "bloodGroup": "AB-",
+    "allergies": "None",
+    "medicalConditions": "None",
+    "medications": "None",
+    "guardianName": "Nidhi Bansal",
+    "emergencyContact": "00000-00034",
+    "lastUpdated": "2026-10-09",
+    "height": "164 cm",
+    "weight": "57 kg",
+    "dateOfBirth": "2010-12-20",
+    "vision": "Corrected Vision",
+    "dentalHealth": "Needs Follow-up",
+    "vitalsHistory": [
+      {
+        "date": "2025-10-09",
+        "height": "158 cm",
+        "weight": "53 kg",
+        "bmi": "21.2 (Normal)",
+        "notes": "Grade 9 Annual Checkup"
+      },
+      {
+        "date": "2026-10-09",
+        "height": "164 cm",
+        "weight": "57 kg",
+        "bmi": "21.2 (Normal)",
+        "notes": "Grade 10 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1035",
+    "name": "Anika Dutta",
+    "class": "11-Science",
+    "grade": "11",
+    "section": "Science",
+    "bloodGroup": "A+",
+    "allergies": "None",
+    "medicalConditions": "None",
+    "medications": "None",
+    "guardianName": "Subhash Dutta",
+    "emergencyContact": "00000-00035",
+    "lastUpdated": "2025-03-14",
+    "height": "170 cm",
+    "weight": "62 kg",
+    "dateOfBirth": "2009-01-03",
+    "vision": "6/6",
+    "dentalHealth": "Good",
+    "vitalsHistory": [
+      {
+        "date": "2024-03-14",
+        "height": "165 cm",
+        "weight": "59 kg",
+        "bmi": "21.7 (Normal)",
+        "notes": "Grade 10 Annual Checkup"
+      },
+      {
+        "date": "2025-03-14",
+        "height": "170 cm",
+        "weight": "62 kg",
+        "bmi": "21.5 (Normal)",
+        "notes": "Grade 11 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1036",
+    "name": "Veer Choudhary",
+    "class": "11-Commerce",
+    "grade": "11",
+    "section": "Commerce",
+    "bloodGroup": "B+",
+    "allergies": "Dust",
+    "medicalConditions": "None",
+    "medications": "None",
+    "guardianName": "Kavita Choudhary",
+    "emergencyContact": "00000-00036",
+    "lastUpdated": "2026-06-19",
+    "height": "166 cm",
+    "weight": "63 kg",
+    "dateOfBirth": "2009-02-10",
+    "vision": "Normal",
+    "dentalHealth": "Good",
+    "vitalsHistory": [
+      {
+        "date": "2025-06-19",
+        "height": "160 cm",
+        "weight": "59 kg",
+        "bmi": "23.0 (Normal)",
+        "notes": "Grade 10 Annual Checkup"
+      },
+      {
+        "date": "2026-06-19",
+        "height": "166 cm",
+        "weight": "63 kg",
+        "bmi": "22.9 (Normal)",
+        "notes": "Grade 11 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1037",
+    "name": "Mahira Sheikh",
+    "class": "11-Humanities",
+    "grade": "11",
+    "section": "Humanities",
+    "bloodGroup": "O+",
+    "allergies": "Peanuts",
+    "medicalConditions": "Asthma",
+    "medications": "Inhaler",
+    "guardianName": "Imran Sheikh",
+    "emergencyContact": "00000-00037",
+    "lastUpdated": "2026-09-24",
+    "height": "167 cm",
+    "weight": "64 kg",
+    "dateOfBirth": "2009-03-17",
+    "vision": "Needs Glasses",
+    "dentalHealth": "Braces",
+    "vitalsHistory": [
+      {
+        "date": "2025-09-24",
+        "height": "162 cm",
+        "weight": "61 kg",
+        "bmi": "23.2 (Normal)",
+        "notes": "Grade 10 Annual Checkup"
+      },
+      {
+        "date": "2026-09-24",
+        "height": "167 cm",
+        "weight": "64 kg",
+        "bmi": "22.9 (Normal)",
+        "notes": "Grade 11 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1038",
+    "name": "Siddharth Rao",
+    "class": "12-Science",
+    "grade": "12",
+    "section": "Science",
+    "bloodGroup": "AB+",
+    "allergies": "Milk",
+    "medicalConditions": "Lactose Intolerance",
+    "medications": "None",
+    "guardianName": "Anupama Rao",
+    "emergencyContact": "00000-00038",
+    "lastUpdated": "2026-02-10",
+    "height": "172 cm",
+    "weight": "68 kg",
+    "dateOfBirth": "2008-04-24",
+    "vision": "Corrected Vision",
+    "dentalHealth": "Retainer",
+    "vitalsHistory": [
+      {
+        "date": "2025-02-10",
+        "height": "166 cm",
+        "weight": "64 kg",
+        "bmi": "23.2 (Normal)",
+        "notes": "Grade 11 Annual Checkup"
+      },
+      {
+        "date": "2026-02-10",
+        "height": "172 cm",
+        "weight": "68 kg",
+        "bmi": "23.0 (Normal)",
+        "notes": "Grade 12 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1039",
+    "name": "Misha Fernandes",
+    "class": "12-Commerce",
+    "grade": "12",
+    "section": "Commerce",
+    "bloodGroup": "A-",
+    "allergies": "Pollen",
+    "medicalConditions": "Seasonal Allergic Rhinitis",
+    "medications": "Antihistamine",
+    "guardianName": "Joseph Fernandes",
+    "emergencyContact": "00000-00039",
+    "lastUpdated": "2026-05-15",
+    "height": "173 cm",
+    "weight": "62 kg",
+    "dateOfBirth": "2008-05-07",
+    "vision": "6/6",
+    "dentalHealth": "Cavity Treatment",
+    "vitalsHistory": [
+      {
+        "date": "2025-05-15",
+        "height": "168 cm",
+        "weight": "59 kg",
+        "bmi": "20.9 (Normal)",
+        "notes": "Grade 11 Annual Checkup"
+      },
+      {
+        "date": "2026-05-15",
+        "height": "173 cm",
+        "weight": "62 kg",
+        "bmi": "20.7 (Normal)",
+        "notes": "Grade 12 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1040",
+    "name": "Aditya Narang",
+    "class": "12-Humanities",
+    "grade": "12",
+    "section": "Humanities",
+    "bloodGroup": "B-",
+    "allergies": "Eggs",
+    "medicalConditions": "Eczema",
+    "medications": "Topical Cream",
+    "guardianName": "Preeti Narang",
+    "emergencyContact": "00000-00040",
+    "lastUpdated": "2026-08-20",
+    "height": "174 cm",
+    "weight": "63 kg",
+    "dateOfBirth": "2008-06-14",
+    "vision": "Normal",
+    "dentalHealth": "Needs Follow-up",
+    "vitalsHistory": [
+      {
+        "date": "2025-08-20",
+        "height": "168 cm",
+        "weight": "59 kg",
+        "bmi": "20.9 (Normal)",
+        "notes": "Grade 11 Annual Checkup"
+      },
+      {
+        "date": "2026-08-20",
+        "height": "174 cm",
+        "weight": "63 kg",
+        "bmi": "20.8 (Normal)",
+        "notes": "Grade 12 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1041",
+    "name": "Navya Sood",
+    "class": "1-C",
+    "grade": "1",
+    "section": "C",
+    "bloodGroup": "O-",
+    "allergies": "None",
+    "medicalConditions": "Migraine",
+    "medications": "Prescribed Migraine Medicine",
+    "guardianName": "Rajeev Sood",
+    "emergencyContact": "00000-00041",
+    "lastUpdated": "2025-01-25",
+    "height": "119 cm",
+    "weight": "24 kg",
+    "dateOfBirth": "2019-07-21",
+    "vision": "Needs Glasses",
+    "dentalHealth": "Good",
+    "vitalsHistory": [
+      {
+        "date": "2024-01-25",
+        "height": "114 cm",
+        "weight": "21 kg",
+        "bmi": "16.2 (Mild Thinness)",
+        "notes": "UKG Annual Checkup"
+      },
+      {
+        "date": "2025-01-25",
+        "height": "119 cm",
+        "weight": "24 kg",
+        "bmi": "16.9 (Mild Thinness)",
+        "notes": "Grade 1 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1042",
+    "name": "Dev Khanna",
+    "class": "2-C",
+    "grade": "2",
+    "section": "C",
+    "bloodGroup": "AB-",
+    "allergies": "Soy",
+    "medicalConditions": "Anaemia",
+    "medications": "Iron Supplement",
+    "guardianName": "Seema Khanna",
+    "emergencyContact": "00000-00042",
+    "lastUpdated": "2026-04-11",
+    "height": "124 cm",
+    "weight": "28 kg",
+    "dateOfBirth": "2018-08-04",
+    "vision": "Corrected Vision",
+    "dentalHealth": "Good",
+    "vitalsHistory": [
+      {
+        "date": "2025-04-11",
+        "height": "118 cm",
+        "weight": "24 kg",
+        "bmi": "17.2 (Normal)",
+        "notes": "Grade 1 Annual Checkup"
+      },
+      {
+        "date": "2026-04-11",
+        "height": "124 cm",
+        "weight": "28 kg",
+        "bmi": "18.2 (Normal)",
+        "notes": "Grade 2 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1043",
+    "name": "Shanaya Thomas",
+    "class": "3-C",
+    "grade": "3",
+    "section": "C",
+    "bloodGroup": "A+",
+    "allergies": "Shellfish",
+    "medicalConditions": "None",
+    "medications": "Emergency Auto-Injector",
+    "guardianName": "Mathew Thomas",
+    "emergencyContact": "00000-00043",
+    "lastUpdated": "2026-07-16",
+    "height": "130 cm",
+    "weight": "33 kg",
+    "dateOfBirth": "2017-09-11",
+    "vision": "6/6",
+    "dentalHealth": "Braces",
+    "vitalsHistory": [
+      {
+        "date": "2025-07-16",
+        "height": "125 cm",
+        "weight": "30 kg",
+        "bmi": "19.2 (Normal)",
+        "notes": "Grade 2 Annual Checkup"
+      },
+      {
+        "date": "2026-07-16",
+        "height": "130 cm",
+        "weight": "33 kg",
+        "bmi": "19.5 (Normal)",
+        "notes": "Grade 3 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1044",
+    "name": "Yash Trivedi",
+    "class": "4-C",
+    "grade": "4",
+    "section": "C",
+    "bloodGroup": "B+",
+    "allergies": "Latex",
+    "medicalConditions": "Contact Dermatitis",
+    "medications": "Barrier Cream",
+    "guardianName": "Jyoti Trivedi",
+    "emergencyContact": "00000-00044",
+    "lastUpdated": "2026-10-21",
+    "height": "136 cm",
+    "weight": "38 kg",
+    "dateOfBirth": "2016-10-18",
+    "vision": "Normal",
+    "dentalHealth": "Retainer",
+    "vitalsHistory": [
+      {
+        "date": "2025-10-21",
+        "height": "130 cm",
+        "weight": "34 kg",
+        "bmi": "20.1 (Normal)",
+        "notes": "Grade 3 Annual Checkup"
+      },
+      {
+        "date": "2026-10-21",
+        "height": "136 cm",
+        "weight": "38 kg",
+        "bmi": "20.5 (Normal)",
+        "notes": "Grade 4 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1045",
+    "name": "Inaya Qureshi",
+    "class": "5-C",
+    "grade": "5",
+    "section": "C",
+    "bloodGroup": "O+",
+    "allergies": "Bee Stings",
+    "medicalConditions": "Severe Allergy",
+    "medications": "Emergency Auto-Injector",
+    "guardianName": "Farida Qureshi",
+    "emergencyContact": "00000-00045",
+    "lastUpdated": "2026-03-26",
+    "height": "142 cm",
+    "weight": "43 kg",
+    "dateOfBirth": "2015-11-25",
+    "vision": "Needs Glasses",
+    "dentalHealth": "Cavity Treatment",
+    "vitalsHistory": [
+      {
+        "date": "2025-03-26",
+        "height": "137 cm",
+        "weight": "40 kg",
+        "bmi": "21.3 (Normal)",
+        "notes": "Grade 4 Annual Checkup"
+      },
+      {
+        "date": "2026-03-26",
+        "height": "142 cm",
+        "weight": "43 kg",
+        "bmi": "21.3 (Normal)",
+        "notes": "Grade 5 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1046",
+    "name": "Lakshya Chauhan",
+    "class": "7-C",
+    "grade": "7",
+    "section": "C",
+    "bloodGroup": "AB+",
+    "allergies": "None",
+    "medicalConditions": "None",
+    "medications": "None",
+    "guardianName": "Mahesh Chauhan",
+    "emergencyContact": "00000-00046",
+    "lastUpdated": "2026-06-12",
+    "height": "147 cm",
+    "weight": "44 kg",
+    "dateOfBirth": "2013-12-08",
+    "vision": "Corrected Vision",
+    "dentalHealth": "Needs Follow-up",
+    "vitalsHistory": [
+      {
+        "date": "2025-06-12",
+        "height": "141 cm",
+        "weight": "40 kg",
+        "bmi": "20.1 (Normal)",
+        "notes": "Grade 6 Annual Checkup"
+      },
+      {
+        "date": "2026-06-12",
+        "height": "147 cm",
+        "weight": "44 kg",
+        "bmi": "20.4 (Normal)",
+        "notes": "Grade 7 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1047",
+    "name": "Prisha Anand",
+    "class": "8-C",
+    "grade": "8",
+    "section": "C",
+    "bloodGroup": "A-",
+    "allergies": "None",
+    "medicalConditions": "None",
+    "medications": "None",
+    "guardianName": "Ritu Anand",
+    "emergencyContact": "00000-00047",
+    "lastUpdated": "2025-09-17",
+    "height": "153 cm",
+    "weight": "49 kg",
+    "dateOfBirth": "2012-01-15",
+    "vision": "6/6",
+    "dentalHealth": "Good",
+    "vitalsHistory": [
+      {
+        "date": "2024-09-17",
+        "height": "148 cm",
+        "weight": "46 kg",
+        "bmi": "21.0 (Normal)",
+        "notes": "Grade 7 Annual Checkup"
+      },
+      {
+        "date": "2025-09-17",
+        "height": "153 cm",
+        "weight": "49 kg",
+        "bmi": "20.9 (Normal)",
+        "notes": "Grade 8 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1048",
+    "name": "Harsh Vardhan",
+    "class": "9-C",
+    "grade": "9",
+    "section": "C",
+    "bloodGroup": "B-",
+    "allergies": "Dust",
+    "medicalConditions": "None",
+    "medications": "None",
+    "guardianName": "Naveen Vardhan",
+    "emergencyContact": "00000-00048",
+    "lastUpdated": "2026-02-22",
+    "height": "158 cm",
+    "weight": "53 kg",
+    "dateOfBirth": "2011-02-22",
+    "vision": "Normal",
+    "dentalHealth": "Good",
+    "vitalsHistory": [
+      {
+        "date": "2025-02-22",
+        "height": "152 cm",
+        "weight": "49 kg",
+        "bmi": "21.2 (Normal)",
+        "notes": "Grade 8 Annual Checkup"
+      },
+      {
+        "date": "2026-02-22",
+        "height": "158 cm",
+        "weight": "53 kg",
+        "bmi": "21.2 (Normal)",
+        "notes": "Grade 9 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1049",
+    "name": "Aanya Gill",
+    "class": "10-C",
+    "grade": "10",
+    "section": "C",
+    "bloodGroup": "O-",
+    "allergies": "Peanuts",
+    "medicalConditions": "Asthma",
+    "medications": "Inhaler",
+    "guardianName": "Simran Gill",
+    "emergencyContact": "00000-00049",
+    "lastUpdated": "2026-05-08",
+    "height": "164 cm",
+    "weight": "58 kg",
+    "dateOfBirth": "2010-03-05",
+    "vision": "Needs Glasses",
+    "dentalHealth": "Braces",
+    "vitalsHistory": [
+      {
+        "date": "2025-05-08",
+        "height": "159 cm",
+        "weight": "55 kg",
+        "bmi": "21.8 (Normal)",
+        "notes": "Grade 9 Annual Checkup"
+      },
+      {
+        "date": "2026-05-08",
+        "height": "164 cm",
+        "weight": "58 kg",
+        "bmi": "21.6 (Normal)",
+        "notes": "Grade 10 Health Review"
+      }
+    ]
+  },
+  {
+    "id": "STU-1050",
+    "name": "Kian Mathew",
+    "class": "12-Arts",
+    "grade": "12",
+    "section": "Arts",
+    "bloodGroup": "AB-",
+    "allergies": "Milk",
+    "medicalConditions": "Lactose Intolerance",
+    "medications": "None",
+    "guardianName": "Thomas Mathew",
+    "emergencyContact": "00000-00050",
+    "lastUpdated": "2026-08-13",
+    "height": "174 cm",
+    "weight": "66 kg",
+    "dateOfBirth": "2008-04-12",
+    "vision": "Corrected Vision",
+    "dentalHealth": "Retainer",
+    "vitalsHistory": [
+      {
+        "date": "2025-08-13",
+        "height": "168 cm",
+        "weight": "62 kg",
+        "bmi": "22.0 (Normal)",
+        "notes": "Grade 11 Annual Checkup"
+      },
+      {
+        "date": "2026-08-13",
+        "height": "174 cm",
+        "weight": "66 kg",
+        "bmi": "21.8 (Normal)",
+        "notes": "Grade 12 Health Review"
+      }
+    ]
+  }
+]
